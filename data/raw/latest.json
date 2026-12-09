@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-07T05:43:18.914036+00:00",
+  "collected_at": "2026-12-09T09:00:49.699150+00:00",
   "errors": [],
   "repos": [
     {
       "full_name": "cloudflare/security-audit-skill",
       "html_url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "stars": 82861,
-      "forks": 5656,
+      "stars": 83453,
+      "forks": 5716,
       "open_issues": 151,
       "language": "JavaScript",
       "created_at": "2026-06-18T14:08:44Z",
@@ -21,18 +21,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "yetone/magpie",
       "html_url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "stars": 46348,
-      "forks": 4294,
-      "open_issues": 6280,
+      "stars": 47108,
+      "forks": 4381,
+      "open_issues": 6497,
       "language": "Go",
       "created_at": "2026-09-23T16:22:35Z",
-      "pushed_at": "2026-12-07T05:37:36Z",
+      "pushed_at": "2026-12-09T08:58:16Z",
       "topics": [
         "ai-agents",
         "chatgpt",
@@ -57,14 +57,14 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "xai-org/grok-build",
       "html_url": "https://github.com/xai-org/grok-build",
       "description": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
-      "stars": 28158,
-      "forks": 5289,
+      "stars": 28216,
+      "forks": 5290,
       "open_issues": 0,
       "language": "Rust",
       "created_at": "2026-07-14T20:04:23Z",
@@ -77,15 +77,15 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "lemomo-ai/lemo-opuscar",
       "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "stars": 26441,
-      "forks": 3512,
-      "open_issues": 3,
+      "stars": 27294,
+      "forks": 3630,
+      "open_issues": 4,
       "language": "JavaScript",
       "created_at": "2026-09-26T10:10:41Z",
       "pushed_at": "2026-11-26T09:48:06Z",
@@ -119,18 +119,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "Vincentwei1021/video-shotcraft",
       "html_url": "https://github.com/Vincentwei1021/video-shotcraft",
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
-      "stars": 25435,
-      "forks": 2285,
-      "open_issues": 8,
+      "stars": 25975,
+      "forks": 2337,
+      "open_issues": 11,
       "language": "TypeScript",
       "created_at": "2026-07-19T11:44:41Z",
-      "pushed_at": "2026-12-05T14:35:03Z",
+      "pushed_at": "2026-12-09T08:26:48Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -154,18 +154,18 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "lidge-jun/opencodex",
       "html_url": "https://github.com/lidge-jun/opencodex",
       "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
-      "stars": 18898,
-      "forks": 1543,
-      "open_issues": 154,
+      "stars": 18935,
+      "forks": 1540,
+      "open_issues": 95,
       "language": "TypeScript",
       "created_at": "2026-06-18T23:03:18Z",
-      "pushed_at": "2026-12-05T05:55:08Z",
+      "pushed_at": "2026-12-09T08:41:53Z",
       "topics": [
         "ai-gateway",
         "ai-tools",
@@ -195,15 +195,15 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "google/artemis",
       "html_url": "https://github.com/google/artemis",
       "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
-      "stars": 18469,
-      "forks": 2075,
-      "open_issues": 196,
+      "stars": 18737,
+      "forks": 2121,
+      "open_issues": 199,
       "language": "Python",
       "created_at": "2026-08-13T17:59:37Z",
       "pushed_at": "2026-10-01T21:37:15Z",
@@ -221,15 +221,15 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "kajisho5/ffmpeg-skill",
       "html_url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "stars": 14805,
-      "forks": 1145,
-      "open_issues": 13,
+      "stars": 15323,
+      "forks": 1167,
+      "open_issues": 15,
       "language": "Python",
       "created_at": "2026-09-03T14:33:38Z",
       "pushed_at": "2026-12-07T01:13:54Z",
@@ -263,18 +263,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "genspark-ai/genoffice",
       "html_url": "https://github.com/genspark-ai/genoffice",
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-      "stars": 13423,
-      "forks": 1866,
-      "open_issues": 114,
+      "stars": 13670,
+      "forks": 1887,
+      "open_issues": 99,
       "language": "TypeScript",
       "created_at": "2026-07-31T09:40:58Z",
-      "pushed_at": "2026-12-07T03:48:42Z",
+      "pushed_at": "2026-12-09T08:41:02Z",
       "topics": [
         "ai",
         "ai-agent",
@@ -306,56 +306,48 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
-      "full_name": "omnigent-ai/omnigent",
-      "html_url": "https://github.com/omnigent-ai/omnigent",
-      "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
-      "stars": 11701,
-      "forks": 1981,
-      "open_issues": 2713,
-      "language": "Python",
-      "created_at": "2026-06-11T12:18:13Z",
-      "pushed_at": "2026-12-07T05:34:01Z",
+      "full_name": "patch-gg/pixelfx",
+      "html_url": "https://github.com/patch-gg/pixelfx",
+      "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+      "stars": 11974,
+      "forks": 1493,
+      "open_issues": 25,
+      "language": "JavaScript",
+      "created_at": "2026-10-30T06:43:25Z",
+      "pushed_at": "2026-11-13T08:43:39Z",
       "topics": [
-        "agent-framework",
-        "agent-governance",
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "llm",
-        "ml",
-        "multi-agent",
-        "python",
-        "sandbox"
+        "agent-skills",
+        "animation",
+        "canvas",
+        "claude-code-plugin",
+        "gamedev",
+        "pixel-art",
+        "sprite-sheet",
+        "vfx"
       ],
       "archived": false,
       "fork": false,
       "bucket": "coding_agents",
       "buckets": [
         "coding_agents",
-        "white_collar"
+        "skills_plugins"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "trailhq/Trail-Code",
       "html_url": "https://github.com/trailhq/Trail-Code",
       "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
-      "stars": 11676,
-      "forks": 1049,
-      "open_issues": 289,
+      "stars": 11724,
+      "forks": 1053,
+      "open_issues": 292,
       "language": "TypeScript",
       "created_at": "2026-07-03T13:44:21Z",
-      "pushed_at": "2026-12-06T06:04:01Z",
+      "pushed_at": "2026-12-09T06:05:04Z",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -383,44 +375,14 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "patch-gg/pixelfx",
-      "html_url": "https://github.com/patch-gg/pixelfx",
-      "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-      "stars": 11620,
-      "forks": 1446,
-      "open_issues": 24,
-      "language": "JavaScript",
-      "created_at": "2026-10-30T06:43:25Z",
-      "pushed_at": "2026-11-13T08:43:39Z",
-      "topics": [
-        "agent-skills",
-        "animation",
-        "canvas",
-        "claude-code-plugin",
-        "gamedev",
-        "pixel-art",
-        "sprite-sheet",
-        "vfx"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "coding_agents",
-      "buckets": [
-        "coding_agents",
-        "skills_plugins"
-      ],
-      "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "miqdadbadjuber/anti-slop",
       "html_url": "https://github.com/miqdadbadjuber/anti-slop",
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
-      "stars": 10978,
-      "forks": 736,
+      "stars": 11129,
+      "forks": 741,
       "open_issues": 6,
       "language": "Python",
       "created_at": "2026-08-07T10:29:56Z",
@@ -445,48 +407,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "openfilm/openfilm",
-      "html_url": "https://github.com/openfilm/openfilm",
-      "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
-      "stars": 10456,
-      "forks": 1056,
-      "open_issues": 10,
-      "language": "TypeScript",
-      "created_at": "2026-10-04T09:29:07Z",
-      "pushed_at": "2026-12-07T05:10:57Z",
-      "topics": [
-        "ai-video",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "html",
-        "motion-graphics",
-        "video-agent",
-        "video-editor"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "coding_agents",
-      "buckets": [
-        "coding_agents",
-        "white_collar"
-      ],
-      "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "kaomei/stickman-video-director",
       "html_url": "https://github.com/kaomei/stickman-video-director",
       "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-      "stars": 10242,
-      "forks": 1741,
-      "open_issues": 2,
+      "stars": 10720,
+      "forks": 1801,
+      "open_issues": 0,
       "language": "JavaScript",
       "created_at": "2026-08-03T07:44:33Z",
-      "pushed_at": "2026-12-06T11:25:38Z",
+      "pushed_at": "2026-12-09T04:52:20Z",
       "topics": [
         "agent-skills",
         "ai-animation-generator",
@@ -518,18 +450,48 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "openfilm/openfilm",
+      "html_url": "https://github.com/openfilm/openfilm",
+      "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
+      "stars": 10592,
+      "forks": 1066,
+      "open_issues": 32,
+      "language": "TypeScript",
+      "created_at": "2026-10-04T09:29:07Z",
+      "pushed_at": "2026-12-08T08:33:52Z",
+      "topics": [
+        "ai-video",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "html",
+        "motion-graphics",
+        "video-agent",
+        "video-editor"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "coding_agents",
+      "buckets": [
+        "coding_agents",
+        "white_collar"
+      ],
+      "source": "search",
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "mdiri-ai/SoduWork",
       "html_url": "https://github.com/mdiri-ai/SoduWork",
       "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-      "stars": 10213,
-      "forks": 1021,
-      "open_issues": 121,
+      "stars": 10330,
+      "forks": 1029,
+      "open_issues": 98,
       "language": "JavaScript",
       "created_at": "2026-10-29T02:43:14Z",
-      "pushed_at": "2026-12-07T03:33:43Z",
+      "pushed_at": "2026-12-09T07:46:28Z",
       "topics": [
         "agent-harness",
         "agent-orchestration",
@@ -560,18 +522,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "rehan-remade/universal-modder",
       "html_url": "https://github.com/rehan-remade/universal-modder",
       "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
-      "stars": 10087,
-      "forks": 1146,
-      "open_issues": 45,
+      "stars": 10113,
+      "forks": 1148,
+      "open_issues": 49,
       "language": "Python",
       "created_at": "2026-09-30T05:00:35Z",
-      "pushed_at": "2026-12-07T00:41:12Z",
+      "pushed_at": "2026-12-09T06:34:31Z",
       "topics": [
         "age-of-empires",
         "claude-code",
@@ -592,18 +554,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "zai-org/ZCode",
       "html_url": "https://github.com/zai-org/ZCode",
       "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
-      "stars": 9090,
-      "forks": 2840,
+      "stars": 9123,
+      "forks": 2850,
       "open_issues": 11,
       "language": "TypeScript",
       "created_at": "2026-09-20T12:01:16Z",
-      "pushed_at": "2026-11-23T08:14:37Z",
+      "pushed_at": "2026-12-07T11:13:55Z",
       "topics": [],
       "archived": false,
       "fork": false,
@@ -613,14 +575,14 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "microsoft/TokenEconomizer",
       "html_url": "https://github.com/microsoft/TokenEconomizer",
       "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-      "stars": 8437,
-      "forks": 610,
+      "stars": 8495,
+      "forks": 617,
       "open_issues": 43,
       "language": "Python",
       "created_at": "2026-10-13T04:16:50Z",
@@ -653,15 +615,15 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "Oldcircle/geo-sleuth",
       "html_url": "https://github.com/Oldcircle/geo-sleuth",
       "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
-      "stars": 8268,
-      "forks": 987,
-      "open_issues": 24,
+      "stars": 8360,
+      "forks": 991,
+      "open_issues": 25,
       "language": "Python",
       "created_at": "2026-09-18T08:51:34Z",
       "pushed_at": "2026-12-02T10:45:00Z",
@@ -693,15 +655,15 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "tamaratran/fast-jev-compaction",
       "html_url": "https://github.com/tamaratran/fast-jev-compaction",
       "description": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.",
-      "stars": 8052,
-      "forks": 596,
-      "open_issues": 124,
+      "stars": 8063,
+      "forks": 597,
+      "open_issues": 125,
       "language": "TypeScript",
       "created_at": "2026-09-17T05:57:20Z",
       "pushed_at": "2026-09-18T04:45:31Z",
@@ -714,18 +676,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "Louis-CFM/coucou",
       "html_url": "https://github.com/Louis-CFM/coucou",
       "description": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen. Remembers your Claude sessions, and Mochis, small agents, work on your repos.",
-      "stars": 7602,
-      "forks": 1263,
-      "open_issues": 492,
+      "stars": 7625,
+      "forks": 1267,
+      "open_issues": 495,
       "language": "Swift",
       "created_at": "2026-09-27T21:54:12Z",
-      "pushed_at": "2026-12-04T18:29:53Z",
+      "pushed_at": "2026-12-09T08:54:13Z",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -756,14 +718,14 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "eternityspring/shuohao-skills",
       "html_url": "https://github.com/eternityspring/shuohao-skills",
       "description": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.",
-      "stars": 7529,
-      "forks": 1070,
+      "stars": 7598,
+      "forks": 1078,
       "open_issues": 5,
       "language": "JavaScript",
       "created_at": "2026-08-06T10:38:49Z",
@@ -778,60 +740,67 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
-      "full_name": "internet-court/internet-court-skill",
-      "html_url": "https://github.com/internet-court/internet-court-skill",
-      "description": "The trust layer for agent-to-agent commerce — natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution as one open, catch-all Agent Skill / Claude Code plugin.",
-      "stars": 7250,
-      "forks": 132,
-      "open_issues": 33,
-      "language": "TypeScript",
-      "created_at": "2026-06-16T13:20:01Z",
-      "pushed_at": "2026-11-24T13:40:11Z",
+      "full_name": "AIScientists-Dev/academic-humanizer",
+      "html_url": "https://github.com/AIScientists-Dev/academic-humanizer",
+      "description": "Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Code, Codex, and MorphMind.",
+      "stars": 7373,
+      "forks": 513,
+      "open_issues": 9,
+      "language": null,
+      "created_at": "2026-06-20T13:23:52Z",
+      "pushed_at": "2026-07-03T07:58:33Z",
       "topics": [
-        "a2a",
-        "adjudication",
-        "agent-payments",
-        "agent-skills",
-        "agentic-commerce",
-        "ai-agents",
-        "claude-code",
-        "claude-plugin",
-        "claude-skill",
-        "codex",
-        "dispute-resolution",
-        "erc-7710",
-        "erc-8004",
-        "escrow",
-        "genlayer",
-        "hermes-agent",
-        "openclaw",
-        "opencode",
-        "web3",
-        "x402"
+        "academic-writing",
+        "grant-writing",
+        "llm",
+        "nih",
+        "nsf",
+        "research",
+        "scientific-writing",
+        "writing-assistant"
       ],
       "archived": false,
       "fork": false,
       "bucket": "coding_agents",
       "buckets": [
-        "coding_agents",
-        "skills_plugins"
+        "coding_agents"
       ],
       "source": "search",
-      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-10"
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "danyuchn/asd-ste100-skill",
+      "html_url": "https://github.com/danyuchn/asd-ste100-skill",
+      "description": "ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English.",
+      "stars": 7299,
+      "forks": 422,
+      "open_issues": 0,
+      "language": "Python",
+      "created_at": "2026-07-20T15:10:41Z",
+      "pushed_at": "2026-12-04T03:25:16Z",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "bucket": "coding_agents",
+      "buckets": [
+        "coding_agents"
+      ],
+      "source": "search",
+      "query": "\"coding agent\" OR \"agentic coding\" OR \"claude code\" OR opencode OR \"codex cli\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "xerj-org/xerj",
       "html_url": "https://github.com/xerj-org/xerj",
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
-      "stars": 25158,
-      "forks": 1396,
-      "open_issues": 143,
+      "stars": 26603,
+      "forks": 1393,
+      "open_issues": 150,
       "language": "Rust",
       "created_at": "2026-06-30T04:32:45Z",
-      "pushed_at": "2026-12-07T04:28:54Z",
+      "pushed_at": "2026-12-09T08:30:57Z",
       "topics": [
         "agent-memory",
         "ai-agents",
@@ -864,18 +833,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "langchain-ai/openwiki",
       "html_url": "https://github.com/langchain-ai/openwiki",
       "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
-      "stars": 18279,
+      "stars": 18304,
       "forks": 1342,
-      "open_issues": 264,
+      "open_issues": 268,
       "language": "TypeScript",
       "created_at": "2026-06-22T23:48:26Z",
-      "pushed_at": "2026-12-06T15:02:58Z",
+      "pushed_at": "2026-12-09T08:09:21Z",
       "topics": [],
       "archived": false,
       "fork": false,
@@ -884,18 +853,18 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "erkamyaman/rust-anything",
       "html_url": "https://github.com/erkamyaman/rust-anything",
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "stars": 14752,
-      "forks": 1255,
-      "open_issues": 20,
+      "stars": 15444,
+      "forks": 1318,
+      "open_issues": 13,
       "language": "Rust",
       "created_at": "2026-11-16T12:10:36Z",
-      "pushed_at": "2026-12-07T05:23:38Z",
+      "pushed_at": "2026-12-09T08:55:40Z",
       "topics": [
         "agent-skills",
         "claude-code",
@@ -925,18 +894,18 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "openai/codex-security",
       "html_url": "https://github.com/openai/codex-security",
       "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
-      "stars": 14597,
-      "forks": 1171,
-      "open_issues": 302,
+      "stars": 14635,
+      "forks": 1173,
+      "open_issues": 468,
       "language": "TypeScript",
       "created_at": "2026-07-13T22:00:13Z",
-      "pushed_at": "2026-12-07T04:18:21Z",
+      "pushed_at": "2026-12-09T06:33:35Z",
       "topics": [
         "ai-security",
         "application-security",
@@ -961,18 +930,18 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
-      "full_name": "wrong-nebula/forma",
-      "html_url": "https://github.com/wrong-nebula/forma",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 11592,
-      "forks": 942,
-      "open_issues": 140,
+      "full_name": "wrong-nebula/sculta",
+      "html_url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars": 14474,
+      "forks": 1187,
+      "open_issues": 130,
       "language": "Rust",
       "created_at": "2026-12-02T18:09:07Z",
-      "pushed_at": "2026-12-06T19:17:18Z",
+      "pushed_at": "2026-12-09T08:58:27Z",
       "topics": [
         "3d",
         "3mf",
@@ -991,18 +960,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "Tencent/BrowserSkill",
       "html_url": "https://github.com/Tencent/BrowserSkill",
       "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
-      "stars": 10958,
-      "forks": 817,
-      "open_issues": 129,
+      "stars": 11007,
+      "forks": 823,
+      "open_issues": 143,
       "language": "TypeScript",
       "created_at": "2026-06-22T07:24:40Z",
-      "pushed_at": "2026-12-05T08:50:11Z",
+      "pushed_at": "2026-12-07T08:07:58Z",
       "topics": [
         "agent",
         "browser-use",
@@ -1016,18 +985,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "superdesigndev/treg",
       "html_url": "https://github.com/superdesigndev/treg",
       "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-      "stars": 10466,
-      "forks": 1145,
-      "open_issues": 509,
+      "stars": 10567,
+      "forks": 1193,
+      "open_issues": 552,
       "language": "Python",
       "created_at": "2026-07-15T13:38:07Z",
-      "pushed_at": "2026-12-07T05:32:07Z",
+      "pushed_at": "2026-12-09T08:47:27Z",
       "topics": [
         "agents",
         "api-keys",
@@ -1048,18 +1017,18 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "kaankiziltug/logo-design-skill",
       "html_url": "https://github.com/kaankiziltug/logo-design-skill",
       "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
-      "stars": 8658,
-      "forks": 668,
+      "stars": 8930,
+      "forks": 675,
       "open_issues": 2,
       "language": "HTML",
       "created_at": "2026-09-26T08:23:34Z",
-      "pushed_at": "2026-11-13T16:32:36Z",
+      "pushed_at": "2026-12-07T13:44:54Z",
       "topics": [
         "agent-skills",
         "branding",
@@ -1078,18 +1047,46 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "microsoft/FreeHand",
+      "html_url": "https://github.com/microsoft/FreeHand",
+      "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+      "stars": 8795,
+      "forks": 610,
+      "open_issues": 237,
+      "language": "Python",
+      "created_at": "2026-11-17T09:07:41Z",
+      "pushed_at": "2026-12-09T08:14:54Z",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "coding_agents",
+      "buckets": [
+        "coding_agents"
+      ],
+      "source": "search",
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "qybaihe/bla",
       "html_url": "https://github.com/qybaihe/bla",
       "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-      "stars": 8401,
-      "forks": 1003,
+      "stars": 8540,
+      "forks": 1021,
       "open_issues": 6,
       "language": "TypeScript",
       "created_at": "2026-10-25T05:25:45Z",
-      "pushed_at": "2026-12-06T16:56:16Z",
+      "pushed_at": "2026-12-09T05:29:38Z",
       "topics": [
         "adversarial-ai",
         "ai-security",
@@ -1120,18 +1117,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "KKKKhazix/agent-autoloop",
       "html_url": "https://github.com/KKKKhazix/agent-autoloop",
       "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-      "stars": 7190,
-      "forks": 1317,
-      "open_issues": 4,
+      "stars": 7284,
+      "forks": 1333,
+      "open_issues": 2,
       "language": "TypeScript",
       "created_at": "2026-11-03T08:02:11Z",
-      "pushed_at": "2026-12-07T05:32:46Z",
+      "pushed_at": "2026-12-09T01:42:28Z",
       "topics": [
         "ai-agents",
         "automation",
@@ -1152,18 +1149,18 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "QingYunA/answer-me-with-html",
       "html_url": "https://github.com/QingYunA/answer-me-with-html",
       "description": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
-      "stars": 6865,
-      "forks": 470,
-      "open_issues": 12,
+      "stars": 6891,
+      "forks": 469,
+      "open_issues": 8,
       "language": "JavaScript",
       "created_at": "2026-10-02T09:57:40Z",
-      "pushed_at": "2026-12-04T12:26:21Z",
+      "pushed_at": "2026-12-09T08:04:14Z",
       "topics": [
         "agent-skill",
         "ai-agent",
@@ -1187,59 +1184,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "Folkbench/folkbench",
-      "html_url": "https://github.com/Folkbench/folkbench",
-      "description": "Folkbench（https://folkbench.com）AI API 中转站评测与排行榜：可用率、稳定性、延迟与成本对比，以及 Folkbench Switch（Claude Code / Codex / Gemini CLI）。",
-      "stars": 6558,
-      "forks": 31,
-      "open_issues": 0,
-      "language": "TypeScript",
-      "created_at": "2026-10-02T09:50:45Z",
-      "pushed_at": "2026-12-07T04:21:18Z",
-      "topics": [
-        "ai-coding",
-        "aider",
-        "api-gateway",
-        "api-relay",
-        "benchmark",
-        "claude",
-        "claude-code",
-        "codex",
-        "data-security",
-        "deepseek",
-        "developer-tools",
-        "gemini",
-        "gemini-cli",
-        "llm",
-        "llm-benchmark",
-        "model-evaluation",
-        "openai-api",
-        "opencode",
-        "rust",
-        "tauri"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "coding_agents",
-      "buckets": [
-        "coding_agents"
-      ],
-      "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "omlahore/RemoveMacAI",
       "html_url": "https://github.com/omlahore/RemoveMacAI",
       "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
-      "stars": 6501,
-      "forks": 182,
+      "stars": 6532,
+      "forks": 183,
       "open_issues": 10,
       "language": "Swift",
       "created_at": "2026-09-29T11:02:39Z",
-      "pushed_at": "2026-12-07T03:06:13Z",
+      "pushed_at": "2026-12-09T03:07:14Z",
       "topics": [
         "ai-blocker",
         "anti-ai",
@@ -1260,18 +1216,18 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "oomol-lab/open-connector",
       "html_url": "https://github.com/oomol-lab/open-connector",
       "description": "Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
-      "stars": 6352,
-      "forks": 652,
-      "open_issues": 7,
+      "stars": 6369,
+      "forks": 657,
+      "open_issues": 9,
       "language": "TypeScript",
       "created_at": "2026-06-29T10:49:36Z",
-      "pushed_at": "2026-12-07T03:56:01Z",
+      "pushed_at": "2026-12-09T08:37:25Z",
       "topics": [
         "agent-tools",
         "ai-agents",
@@ -1299,18 +1255,18 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "vAPI-Network/vapi-network",
       "html_url": "https://github.com/vAPI-Network/vapi-network",
       "description": "Buyer-controlled client for x402 API payments in USDC on Base.",
-      "stars": 6267,
-      "forks": 223,
-      "open_issues": 26,
+      "stars": 6313,
+      "forks": 232,
+      "open_issues": 6,
       "language": "TypeScript",
       "created_at": "2026-10-02T13:05:19Z",
-      "pushed_at": "2026-12-04T14:51:24Z",
+      "pushed_at": "2026-12-08T20:10:50Z",
       "topics": [
         "agent-payments",
         "agentic-payments",
@@ -1333,13 +1289,13 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "shader-effects-inc/shaders",
       "html_url": "https://github.com/shader-effects-inc/shaders",
       "description": "The canvas where agents ship magic.",
-      "stars": 6145,
+      "stars": 6154,
       "forks": 296,
       "open_issues": 3,
       "language": "TypeScript",
@@ -1363,14 +1319,14 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "aicodeking/leanrea",
       "html_url": "https://github.com/aicodeking/leanrea",
       "description": "One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP. Benchmarked: 38% faster, 35% cheaper.",
-      "stars": 5398,
-      "forks": 867,
+      "stars": 5437,
+      "forks": 870,
       "open_issues": 14,
       "language": "Python",
       "created_at": "2026-10-17T02:53:24Z",
@@ -1383,78 +1339,18 @@
         "coding_agents"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "TestSprite/testsprite-cli",
-      "html_url": "https://github.com/TestSprite/testsprite-cli",
-      "description": "Official TestSprite CLI — AI-powered automated testing from your terminal",
-      "stars": 5253,
-      "forks": 307,
-      "open_issues": 3,
-      "language": "TypeScript",
-      "created_at": "2026-06-11T10:44:15Z",
-      "pushed_at": "2026-12-05T08:50:40Z",
-      "topics": [
-        "ai",
-        "cli",
-        "e2e-testing",
-        "playwright",
-        "qa",
-        "test-automation",
-        "testing"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "coding_agents",
-      "buckets": [
-        "coding_agents"
-      ],
-      "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "zenbu-labs/terminal-browser",
-      "html_url": "https://github.com/zenbu-labs/terminal-browser",
-      "description": "A real browser inside your terminal",
-      "stars": 5237,
-      "forks": 272,
-      "open_issues": 166,
-      "language": "Rust",
-      "created_at": "2026-07-06T16:31:11Z",
-      "pushed_at": "2026-12-07T00:57:35Z",
-      "topics": [
-        "browser",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "cli",
-        "codex",
-        "herdr-plugin",
-        "rust",
-        "terminal",
-        "web"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "coding_agents",
-      "buckets": [
-        "coding_agents",
-        "skills_plugins"
-      ],
-      "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "EL4CTEO/blender-skills",
       "html_url": "https://github.com/EL4CTEO/blender-skills",
       "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-      "stars": 5082,
-      "forks": 499,
+      "stars": 5343,
+      "forks": 517,
       "open_issues": 0,
       "language": "Python",
       "created_at": "2026-10-14T19:08:14Z",
-      "pushed_at": "2026-12-04T22:36:07Z",
+      "pushed_at": "2026-12-07T19:00:09Z",
       "topics": [
         "3d",
         "agent-skills",
@@ -1479,50 +1375,87 @@
       "fork": false,
       "bucket": "coding_agents",
       "buckets": [
-        "coding_agents"
+        "coding_agents",
+        "skills_plugins"
       ],
       "source": "search",
-      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
-      "full_name": "DietrichGebert/ponytail",
-      "html_url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 206086,
-      "forks": 11895,
-      "open_issues": 381,
-      "language": "JavaScript",
-      "created_at": "2026-06-12T00:52:37Z",
-      "pushed_at": "2026-11-22T02:31:58Z",
+      "full_name": "zenbu-labs/terminal-browser",
+      "html_url": "https://github.com/zenbu-labs/terminal-browser",
+      "description": "A real browser inside your terminal",
+      "stars": 5318,
+      "forks": 277,
+      "open_issues": 172,
+      "language": "Rust",
+      "created_at": "2026-07-06T16:31:11Z",
+      "pushed_at": "2026-12-09T06:00:48Z",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude",
+        "browser",
         "claude-code",
         "claude-code-plugin",
-        "cursor-rules",
-        "developer-tools",
-        "llm",
-        "prompt-engineering",
-        "yagni"
+        "claude-skills",
+        "cli",
+        "codex",
+        "herdr-plugin",
+        "rust",
+        "terminal",
+        "web"
       ],
       "archived": false,
       "fork": false,
-      "bucket": "skills_plugins",
+      "bucket": "coding_agents",
       "buckets": [
-        "skills_plugins",
-        "white_collar"
+        "coding_agents",
+        "skills_plugins"
       ],
       "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "html_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "stars": 5087,
+      "forks": 464,
+      "open_issues": 20,
+      "language": "Python",
+      "created_at": "2026-11-26T17:53:07Z",
+      "pushed_at": "2026-12-09T00:40:45Z",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "coding_agents",
+      "buckets": [
+        "coding_agents",
+        "skills_plugins"
+      ],
+      "source": "search",
+      "query": "CLI hermes OR openclaw OR \"ai coding agent\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "wheresryan22/anatomy",
       "html_url": "https://github.com/wheresryan22/anatomy",
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "stars": 30661,
-      "forks": 2635,
-      "open_issues": 73,
+      "stars": 30919,
+      "forks": 2657,
+      "open_issues": 74,
       "language": "JavaScript",
       "created_at": "2026-10-08T10:12:49Z",
       "pushed_at": "2026-10-18T20:20:24Z",
@@ -1539,18 +1472,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "google/elephant-goldfish-model",
       "html_url": "https://github.com/google/elephant-goldfish-model",
       "description": "Open-source plugin for designing and reviewing software with agents",
-      "stars": 25550,
-      "forks": 1899,
-      "open_issues": 158,
+      "stars": 26284,
+      "forks": 1950,
+      "open_issues": 133,
       "language": "Python",
       "created_at": "2026-09-13T16:31:06Z",
-      "pushed_at": "2026-12-06T22:05:27Z",
+      "pushed_at": "2026-12-09T07:49:36Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1576,15 +1509,15 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "janestreet/agent_skills",
       "html_url": "https://github.com/janestreet/agent_skills",
       "description": "Agent skills",
-      "stars": 17351,
-      "forks": 1151,
-      "open_issues": 4,
+      "stars": 17917,
+      "forks": 1194,
+      "open_issues": 3,
       "language": null,
       "created_at": "2026-11-03T16:50:21Z",
       "pushed_at": "2026-11-30T15:10:47Z",
@@ -1596,18 +1529,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "jakubkrehel/skills",
       "html_url": "https://github.com/jakubkrehel/skills",
       "description": "A collection of agent skills that help you build great interfaces.",
-      "stars": 13706,
-      "forks": 552,
-      "open_issues": 6,
+      "stars": 13839,
+      "forks": 559,
+      "open_issues": 4,
       "language": "Markdown",
       "created_at": "2026-07-10T08:58:36Z",
-      "pushed_at": "2026-12-06T23:28:02Z",
+      "pushed_at": "2026-12-08T17:08:01Z",
       "topics": [],
       "archived": false,
       "fork": false,
@@ -1616,15 +1549,35 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "RinDig/icm-architect",
+      "html_url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 10300,
+      "forks": 985,
+      "open_issues": 31,
+      "language": "Python",
+      "created_at": "2026-07-18T14:11:04Z",
+      "pushed_at": "2026-10-24T02:19:43Z",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "bucket": "skills_plugins",
+      "buckets": [
+        "skills_plugins"
+      ],
+      "source": "search",
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "haydenschmitty/floorplan",
       "html_url": "https://github.com/haydenschmitty/floorplan",
       "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
-      "stars": 7702,
-      "forks": 715,
-      "open_issues": 110,
+      "stars": 7799,
+      "forks": 720,
+      "open_issues": 116,
       "language": "JavaScript",
       "created_at": "2026-10-27T12:03:01Z",
       "pushed_at": "2026-11-16T16:57:59Z",
@@ -1649,19 +1602,40 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
     },
     {
-      "full_name": "RinDig/icm-architect",
-      "html_url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "stars": 7573,
-      "forks": 675,
-      "open_issues": 19,
-      "language": "Python",
-      "created_at": "2026-07-18T14:11:04Z",
-      "pushed_at": "2026-10-24T02:19:43Z",
-      "topics": [],
+      "full_name": "internet-court/internet-court-skill",
+      "html_url": "https://github.com/internet-court/internet-court-skill",
+      "description": "The trust layer for agent-to-agent commerce — natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution as one open, catch-all Agent Skill / Claude Code plugin.",
+      "stars": 7266,
+      "forks": 133,
+      "open_issues": 33,
+      "language": "TypeScript",
+      "created_at": "2026-06-16T13:20:01Z",
+      "pushed_at": "2026-12-07T19:30:17Z",
+      "topics": [
+        "a2a",
+        "adjudication",
+        "agent-payments",
+        "agent-skills",
+        "agentic-commerce",
+        "ai-agents",
+        "claude-code",
+        "claude-plugin",
+        "claude-skill",
+        "codex",
+        "dispute-resolution",
+        "erc-7710",
+        "erc-8004",
+        "escrow",
+        "genlayer",
+        "hermes-agent",
+        "openclaw",
+        "opencode",
+        "web3",
+        "x402"
+      ],
       "archived": false,
       "fork": false,
       "bucket": "skills_plugins",
@@ -1669,18 +1643,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "EL4CTEO/fast-anything",
       "html_url": "https://github.com/EL4CTEO/fast-anything",
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-      "stars": 6848,
-      "forks": 540,
-      "open_issues": 5,
+      "stars": 7097,
+      "forks": 563,
+      "open_issues": 4,
       "language": "Rust",
       "created_at": "2026-11-21T14:40:27Z",
-      "pushed_at": "2026-12-05T14:09:36Z",
+      "pushed_at": "2026-12-07T15:30:09Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1710,13 +1684,13 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "s1dashu/ip-as-logo-skill",
       "html_url": "https://github.com/s1dashu/ip-as-logo-skill",
       "description": "A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.",
-      "stars": 6835,
+      "stars": 6856,
       "forks": 329,
       "open_issues": 7,
       "language": null,
@@ -1736,13 +1710,49 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "nateherkai/scroll-craft",
+      "html_url": "https://github.com/nateherkai/scroll-craft",
+      "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
+      "stars": 5937,
+      "forks": 826,
+      "open_issues": 33,
+      "language": "JavaScript",
+      "created_at": "2026-08-22T15:25:08Z",
+      "pushed_at": "2026-09-30T13:31:42Z",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-web-design",
+        "anthropic",
+        "claude-code",
+        "claude-code-plugin",
+        "creative-coding",
+        "design-system",
+        "frontend",
+        "interaction-design",
+        "landing-page",
+        "scroll-animation",
+        "scrollytelling",
+        "typography",
+        "web-design"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "skills_plugins",
+      "buckets": [
+        "skills_plugins"
+      ],
+      "source": "search",
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "Appllama/appllama-skills",
       "html_url": "https://github.com/Appllama/appllama-skills",
       "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
-      "stars": 5841,
+      "stars": 5872,
       "forks": 297,
       "open_issues": 2,
       "language": null,
@@ -1777,54 +1787,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "nateherkai/scroll-craft",
-      "html_url": "https://github.com/nateherkai/scroll-craft",
-      "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
-      "stars": 5782,
-      "forks": 803,
-      "open_issues": 33,
-      "language": "JavaScript",
-      "created_at": "2026-08-22T15:25:08Z",
-      "pushed_at": "2026-09-30T13:31:42Z",
-      "topics": [
-        "accessibility",
-        "agent-skills",
-        "ai-web-design",
-        "anthropic",
-        "claude-code",
-        "claude-code-plugin",
-        "creative-coding",
-        "design-system",
-        "frontend",
-        "interaction-design",
-        "landing-page",
-        "scroll-animation",
-        "scrollytelling",
-        "typography",
-        "web-design"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "skills_plugins",
-      "buckets": [
-        "skills_plugins"
-      ],
-      "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "zenstory-ai/drama-skills",
       "html_url": "https://github.com/zenstory-ai/drama-skills",
       "description": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics",
-      "stars": 5455,
-      "forks": 889,
-      "open_issues": 4,
+      "stars": 5550,
+      "forks": 898,
+      "open_issues": 2,
       "language": "Python",
       "created_at": "2026-07-16T16:11:19Z",
-      "pushed_at": "2026-12-01T10:17:22Z",
+      "pushed_at": "2026-12-09T07:38:45Z",
       "topics": [
         "agent-skills",
         "ai-short-drama",
@@ -1852,15 +1826,15 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-10"
+      "query": "\"agent skills\" OR SKILL.md OR \"claude-code-plugin\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
       "html_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
-      "stars": 11692,
-      "forks": 416,
-      "open_issues": 6,
+      "stars": 11764,
+      "forks": 417,
+      "open_issues": 5,
       "language": "Shell",
       "created_at": "2026-08-29T23:37:01Z",
       "pushed_at": "2026-12-03T00:16:30Z",
@@ -1893,14 +1867,14 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "AhmadHassan-BTed/Jantt",
       "html_url": "https://github.com/AhmadHassan-BTed/Jantt",
       "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
-      "stars": 6233,
-      "forks": 29,
+      "stars": 6232,
+      "forks": 28,
       "open_issues": 0,
       "language": "TypeScript",
       "created_at": "2026-08-28T07:32:35Z",
@@ -1934,18 +1908,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "onehumanbeing/esp32-iphone-agent",
       "html_url": "https://github.com/onehumanbeing/esp32-iphone-agent",
       "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
-      "stars": 5934,
-      "forks": 811,
-      "open_issues": 26,
+      "stars": 6015,
+      "forks": 819,
+      "open_issues": 25,
       "language": "Swift",
       "created_at": "2026-10-11T19:10:25Z",
-      "pushed_at": "2026-12-07T05:21:18Z",
+      "pushed_at": "2026-12-07T12:21:26Z",
       "topics": [
         "ai-agent",
         "airplay",
@@ -1975,18 +1949,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "XinaTian/MROffice",
       "html_url": "https://github.com/XinaTian/MROffice",
       "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
-      "stars": 5092,
-      "forks": 288,
+      "stars": 5115,
+      "forks": 289,
       "open_issues": 2,
       "language": "TypeScript",
       "created_at": "2026-11-10T17:54:07Z",
-      "pushed_at": "2026-12-07T02:14:54Z",
+      "pushed_at": "2026-12-08T20:46:07Z",
       "topics": [
         "ai",
         "ai-agent",
@@ -2016,90 +1990,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "Minglink/dsh-infinite-gen-5",
-      "html_url": "https://github.com/Minglink/dsh-infinite-gen-5",
-      "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
-      "stars": 4875,
-      "forks": 711,
-      "open_issues": 35,
-      "language": "JavaScript",
-      "created_at": "2026-08-15T15:47:15Z",
-      "pushed_at": "2026-12-06T10:36:07Z",
-      "topics": [
-        "ai-agent",
-        "antigravity",
-        "binary-analysis",
-        "claude-code",
-        "codex",
-        "decompiler",
-        "deepseek",
-        "deepseek-harness",
-        "deobfuscation",
-        "ghidra",
-        "mcp",
-        "mcp-server",
-        "reverse-engineering",
-        "security-tools",
-        "unicorn",
-        "x64dbg"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "skills_plugins",
-      "buckets": [
-        "skills_plugins"
-      ],
-      "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "gary23w/f-ck_data_brokers",
-      "html_url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 4855,
-      "forks": 448,
-      "open_issues": 27,
-      "language": "Python",
-      "created_at": "2026-11-26T17:53:07Z",
-      "pushed_at": "2026-12-06T23:41:25Z",
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "skills_plugins",
-      "buckets": [
-        "skills_plugins"
-      ],
-      "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "INK-Q/agy-fast",
       "html_url": "https://github.com/INK-Q/agy-fast",
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "stars": 4436,
-      "forks": 225,
-      "open_issues": 9,
+      "stars": 5004,
+      "forks": 248,
+      "open_issues": 16,
       "language": "TypeScript",
       "created_at": "2026-11-19T04:58:46Z",
-      "pushed_at": "2026-12-06T14:55:23Z",
+      "pushed_at": "2026-12-08T06:23:40Z",
       "topics": [
         "ai-agent",
         "ai-coding",
@@ -2129,18 +2031,55 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "Minglink/dsh-infinite-gen-5",
+      "html_url": "https://github.com/Minglink/dsh-infinite-gen-5",
+      "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
+      "stars": 4924,
+      "forks": 725,
+      "open_issues": 35,
+      "language": "JavaScript",
+      "created_at": "2026-08-15T15:47:15Z",
+      "pushed_at": "2026-12-07T17:38:02Z",
+      "topics": [
+        "ai-agent",
+        "antigravity",
+        "binary-analysis",
+        "claude-code",
+        "codex",
+        "decompiler",
+        "deepseek",
+        "deepseek-harness",
+        "deobfuscation",
+        "ghidra",
+        "mcp",
+        "mcp-server",
+        "reverse-engineering",
+        "security-tools",
+        "unicorn",
+        "x64dbg"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "skills_plugins",
+      "buckets": [
+        "skills_plugins"
+      ],
+      "source": "search",
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "goodnight000/api-anything",
       "html_url": "https://github.com/goodnight000/api-anything",
       "description": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",
-      "stars": 4292,
-      "forks": 553,
+      "stars": 4347,
+      "forks": 563,
       "open_issues": 0,
       "language": "TypeScript",
       "created_at": "2026-09-27T11:44:26Z",
-      "pushed_at": "2026-12-07T01:07:40Z",
+      "pushed_at": "2026-12-09T01:57:44Z",
       "topics": [
         "agent-tools",
         "ai-agents",
@@ -2150,6 +2089,7 @@
         "cli",
         "codex",
         "cursor",
+        "gemini-cli-extension",
         "mcp",
         "mcp-server",
         "model-context-protocol",
@@ -2165,18 +2105,47 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "DIYgod/pinky",
+      "html_url": "https://github.com/DIYgod/pinky",
+      "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
+      "stars": 3298,
+      "forks": 354,
+      "open_issues": 20,
+      "language": "Go",
+      "created_at": "2026-11-06T16:53:14Z",
+      "pushed_at": "2026-12-09T03:08:43Z",
+      "topics": [
+        "ai-agent",
+        "android",
+        "claude-code",
+        "ios",
+        "iphone",
+        "mcp",
+        "mcp-server",
+        "phone-automation"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "skills_plugins",
+      "buckets": [
+        "skills_plugins"
+      ],
+      "source": "search",
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "aoci-spec/aoci-code",
       "html_url": "https://github.com/aoci-spec/aoci-code",
       "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
-      "stars": 3238,
-      "forks": 288,
-      "open_issues": 35,
+      "stars": 3268,
+      "forks": 290,
+      "open_issues": 37,
       "language": "Go",
       "created_at": "2026-08-08T11:33:08Z",
-      "pushed_at": "2026-12-07T04:51:52Z",
+      "pushed_at": "2026-12-08T18:24:27Z",
       "topics": [
         "agent-memory",
         "agents-md",
@@ -2206,44 +2175,15 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "DIYgod/pinky",
-      "html_url": "https://github.com/DIYgod/pinky",
-      "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
-      "stars": 3221,
-      "forks": 345,
-      "open_issues": 23,
-      "language": "Go",
-      "created_at": "2026-11-06T16:53:14Z",
-      "pushed_at": "2026-12-07T02:56:15Z",
-      "topics": [
-        "ai-agent",
-        "android",
-        "claude-code",
-        "ios",
-        "iphone",
-        "mcp",
-        "mcp-server",
-        "phone-automation"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "skills_plugins",
-      "buckets": [
-        "skills_plugins"
-      ],
-      "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "shaongitbd/doory",
       "html_url": "https://github.com/shaongitbd/doory",
       "description": "Open source canva alternative",
-      "stars": 3136,
-      "forks": 312,
-      "open_issues": 21,
+      "stars": 3166,
+      "forks": 317,
+      "open_issues": 25,
       "language": "TypeScript",
       "created_at": "2026-10-10T00:03:25Z",
       "pushed_at": "2026-12-06T12:40:26Z",
@@ -2269,13 +2209,13 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "duty1g/x64dbg-mcp-server",
       "html_url": "https://github.com/duty1g/x64dbg-mcp-server",
       "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
-      "stars": 2958,
+      "stars": 2966,
       "forks": 348,
       "open_issues": 0,
       "language": "Zig",
@@ -2309,18 +2249,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "iart-ai/motion-skills",
       "html_url": "https://github.com/iart-ai/motion-skills",
       "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
-      "stars": 2721,
-      "forks": 305,
-      "open_issues": 3,
-      "language": "HTML",
+      "stars": 2821,
+      "forks": 325,
+      "open_issues": 1,
+      "language": "JavaScript",
       "created_at": "2026-06-22T12:40:08Z",
-      "pushed_at": "2026-11-18T06:14:33Z",
+      "pushed_at": "2026-12-09T00:18:51Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2350,15 +2290,15 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "zhuyansen/new-term-radar",
       "html_url": "https://github.com/zhuyansen/new-term-radar",
       "description": "Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them.",
-      "stars": 2266,
-      "forks": 665,
-      "open_issues": 3,
+      "stars": 2276,
+      "forks": 667,
+      "open_issues": 4,
       "language": "Python",
       "created_at": "2026-10-12T07:11:01Z",
       "pushed_at": "2026-11-26T09:50:42Z",
@@ -2384,18 +2324,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "clipy-recorder/clipy",
       "html_url": "https://github.com/clipy-recorder/clipy",
       "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-      "stars": 2062,
-      "forks": 4297,
-      "open_issues": 189,
+      "stars": 2236,
+      "forks": 4378,
+      "open_issues": 194,
       "language": "Rust",
       "created_at": "2026-11-22T16:08:49Z",
-      "pushed_at": "2026-12-06T18:20:04Z",
+      "pushed_at": "2026-12-08T22:37:53Z",
       "topics": [
         "agent-readable",
         "ai-agents",
@@ -2425,13 +2365,54 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "andrew-babo/muse4ai",
+      "html_url": "https://github.com/andrew-babo/muse4ai",
+      "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
+      "stars": 2166,
+      "forks": 104,
+      "open_issues": 2,
+      "language": "TypeScript",
+      "created_at": "2026-11-03T17:45:18Z",
+      "pushed_at": "2026-12-08T10:21:29Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-employees",
+        "ai-workforce",
+        "automation",
+        "cli",
+        "desktop-app",
+        "electron",
+        "linux",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "one-person-company",
+        "open-source",
+        "openapi",
+        "rest-api",
+        "solo-founder",
+        "typescript",
+        "windows"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "skills_plugins",
+      "buckets": [
+        "skills_plugins"
+      ],
+      "source": "search",
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "Ebony-Vinyl/EAC-design-world",
       "html_url": "https://github.com/Ebony-Vinyl/EAC-design-world",
       "description": "DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出",
-      "stars": 2049,
+      "stars": 2071,
       "forks": 53,
       "open_issues": 13,
       "language": "JavaScript",
@@ -2466,18 +2447,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "wuyoscar/AISafetyHot",
       "html_url": "https://github.com/wuyoscar/AISafetyHot",
       "description": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP.",
-      "stars": 2044,
+      "stars": 2046,
       "forks": 38,
       "open_issues": 1,
       "language": "TeX",
       "created_at": "2026-10-01T11:33:59Z",
-      "pushed_at": "2026-12-07T05:23:02Z",
+      "pushed_at": "2026-12-09T08:26:03Z",
       "topics": [
         "ai-alignment",
         "ai-governance",
@@ -2499,18 +2480,18 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "Get-Concord-AI/concord-mcp",
       "html_url": "https://github.com/Get-Concord-AI/concord-mcp",
       "description": "Live messaging for coding agents",
-      "stars": 1925,
-      "forks": 112,
-      "open_issues": 52,
+      "stars": 2002,
+      "forks": 120,
+      "open_issues": 54,
       "language": "TypeScript",
       "created_at": "2026-07-14T16:30:00Z",
-      "pushed_at": "2026-12-06T13:23:19Z",
+      "pushed_at": "2026-12-08T16:57:42Z",
       "topics": [
         "agentic-coding",
         "ai-agents",
@@ -2533,32 +2514,37 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
-      "full_name": "reason-machines/reason-network",
-      "html_url": "https://github.com/reason-machines/reason-network",
-      "description": "Reason Network: your team's coding agents, talking to each other. The engine behind `reason network`.",
-      "stars": 1882,
-      "forks": 168,
-      "open_issues": 69,
-      "language": "Rust",
-      "created_at": "2026-10-16T15:34:34Z",
-      "pushed_at": "2026-12-02T09:36:12Z",
+      "full_name": "scenario-labs/blender-plugin",
+      "html_url": "https://github.com/scenario-labs/blender-plugin",
+      "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
+      "stars": 1917,
+      "forks": 202,
+      "open_issues": 62,
+      "language": "Python",
+      "created_at": "2026-08-30T10:06:41Z",
+      "pushed_at": "2026-12-04T19:05:04Z",
       "topics": [
-        "agent-to-agent",
+        "3d-models",
+        "agentic-ai",
         "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "cursor",
-        "grok",
-        "iroh",
+        "ai-art",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "game-assets",
+        "generative-ai",
+        "image-generation",
         "mcp",
         "mcp-server",
-        "multi-agent",
-        "peer-to-peer",
-        "reason"
+        "pbr",
+        "python",
+        "text-to-3d",
+        "text-to-image",
+        "text-to-video",
+        "textures"
       ],
       "archived": false,
       "fork": false,
@@ -2567,49 +2553,15 @@
         "skills_plugins"
       ],
       "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "marclou/mailcheap",
-      "html_url": "https://github.com/marclou/mailcheap",
-      "description": "Newsletters where you pay for the emails you send, not for dormant subscribers, at a fraction of the price of beehiiv and the like. Open source: self-host it, or use mailcheap.ai.",
-      "stars": 1818,
-      "forks": 467,
-      "open_issues": 13,
-      "language": "JavaScript",
-      "created_at": "2026-10-10T12:55:36Z",
-      "pushed_at": "2026-12-06T10:38:52Z",
-      "topics": [
-        "ai-agents",
-        "amazon-ses",
-        "beehiiv-alternative",
-        "email",
-        "email-marketing",
-        "mailchimp-alternative",
-        "mcp",
-        "mcp-server",
-        "mongodb",
-        "newsletter",
-        "nextjs",
-        "self-hosted",
-        "substack-alternative"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "skills_plugins",
-      "buckets": [
-        "skills_plugins"
-      ],
-      "source": "search",
-      "query": "topic:mcp-server stars:>20 created:>2026-06-10"
+      "query": "topic:mcp-server stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "tigerless-labs/agent-memory",
       "html_url": "https://github.com/tigerless-labs/agent-memory",
       "description": "Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage layer. Claude Code and Codex share one store. No API key.",
-      "stars": 4052,
-      "forks": 196,
-      "open_issues": 17,
+      "stars": 4053,
+      "forks": 197,
+      "open_issues": 18,
       "language": "Python",
       "created_at": "2026-09-01T21:52:29Z",
       "pushed_at": "2026-11-12T08:13:46Z",
@@ -2634,15 +2586,15 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "AML-memory/agent-memory-leaderboard",
       "html_url": "https://github.com/AML-memory/agent-memory-leaderboard",
       "description": "",
-      "stars": 1340,
+      "stars": 1341,
       "forks": 88,
-      "open_issues": 6,
+      "open_issues": 7,
       "language": "Python",
       "created_at": "2026-07-29T06:24:13Z",
       "pushed_at": "2026-11-27T09:53:17Z",
@@ -2654,14 +2606,14 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "AgentMemoryRepo/agentmemoryrepo",
       "html_url": "https://github.com/AgentMemoryRepo/agentmemoryrepo",
       "description": "Spec for Agent Memory Repo",
-      "stars": 895,
-      "forks": 52,
+      "stars": 896,
+      "forks": 51,
       "open_issues": 2,
       "language": null,
       "created_at": "2026-10-04T22:10:48Z",
@@ -2674,14 +2626,14 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "okf-memory/okf-agent-memory",
       "html_url": "https://github.com/okf-memory/okf-agent-memory",
       "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
-      "stars": 886,
-      "forks": 71,
+      "stars": 887,
+      "forks": 72,
       "open_issues": 2,
       "language": "Go",
       "created_at": "2026-09-05T21:26:04Z",
@@ -2713,13 +2665,13 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "mindmuxai/brain.md",
       "html_url": "https://github.com/mindmuxai/brain.md",
       "description": "A persistent, file-based memory layer for coding agents — give Claude Code, Codex & others a project brain (durable decisions, requirements, constraints) via a zero-dependency CLI.",
-      "stars": 740,
+      "stars": 744,
       "forks": 75,
       "open_issues": 0,
       "language": "JavaScript",
@@ -2747,13 +2699,13 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "memcode-in/memcode",
       "html_url": "https://github.com/memcode-in/memcode",
       "description": "Memcode: #1 Memory Layer for AI agents, Building Memory infra for every use case",
-      "stars": 592,
+      "stars": 591,
       "forks": 1,
       "open_issues": 2,
       "language": "Python",
@@ -2767,15 +2719,15 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "harish-gaggar/mcp-server-gateway",
       "html_url": "https://github.com/harish-gaggar/mcp-server-gateway",
       "description": "MCP gateway & OAuth MCP servers. LangGraph agent: memory, eval/tracking, PII guard, context trimming. Docker quick start for enterprise agents.",
-      "stars": 584,
+      "stars": 585,
       "forks": 26,
-      "open_issues": 1,
+      "open_issues": 0,
       "language": "Python",
       "created_at": "2026-08-17T15:55:55Z",
       "pushed_at": "2026-10-03T22:57:08Z",
@@ -2798,13 +2750,13 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "MaxFreedomPollard/Compartment",
       "html_url": "https://github.com/MaxFreedomPollard/Compartment",
       "description": "Encrypted, fully offline agentic memory. One click install, GUI w/ memory map, all OS and agents. Superior memory creation, storage and retrieval.",
-      "stars": 472,
+      "stars": 471,
       "forks": 9,
       "open_issues": 4,
       "language": "Python",
@@ -2839,18 +2791,18 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "mcncarl/agent-memory-vault",
       "html_url": "https://github.com/mcncarl/agent-memory-vault",
       "description": "Markdown-first shared memory vault for Claude Code and Codex with SQLite, Zvec, Git, closeout, and audit",
-      "stars": 370,
+      "stars": 371,
       "forks": 51,
       "open_issues": 0,
       "language": "Python",
       "created_at": "2026-06-20T03:04:54Z",
-      "pushed_at": "2026-12-04T17:08:19Z",
+      "pushed_at": "2026-12-07T16:21:21Z",
       "topics": [
         "agent-memory",
         "claude-code",
@@ -2866,14 +2818,14 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "JordyZomer/lemmalog",
       "html_url": "https://github.com/JordyZomer/lemmalog",
       "description": "A Datalog engine for LLM agent memory: stratified rules, provenance-tracked facts, incremental derivation, and an MCP server that lets your harness use it as a shared brain.",
-      "stars": 356,
-      "forks": 30,
+      "stars": 358,
+      "forks": 31,
       "open_issues": 0,
       "language": "Rust",
       "created_at": "2026-08-27T07:06:55Z",
@@ -2894,14 +2846,14 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "rlaope/deepseek-bot",
       "html_url": "https://github.com/rlaope/deepseek-bot",
       "description": "The agentic memory & message gateway for deepseek-harness",
-      "stars": 296,
-      "forks": 29,
+      "stars": 297,
+      "forks": 30,
       "open_issues": 1,
       "language": "TypeScript",
       "created_at": "2026-10-06T08:44:20Z",
@@ -2927,13 +2879,13 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "libingzheren/Jev-Mem",
       "html_url": "https://github.com/libingzheren/Jev-Mem",
       "description": "Jev-Mem: System-One Controlled Agentic Memory",
-      "stars": 294,
+      "stars": 295,
       "forks": 28,
       "open_issues": 2,
       "language": "Python",
@@ -2956,18 +2908,18 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "openJiuwen-ai/agent-memory",
       "html_url": "https://github.com/openJiuwen-ai/agent-memory",
       "description": "Memory is a long-term memory module for AI agents, providing capabilities for memory extraction, storage, retrieval, and migration for agents running on the openJiuwen framework.",
-      "stars": 250,
-      "forks": 35,
-      "open_issues": 124,
+      "stars": 254,
+      "forks": 36,
+      "open_issues": 140,
       "language": "Python",
       "created_at": "2026-06-18T02:33:51Z",
-      "pushed_at": "2026-12-07T03:43:31Z",
+      "pushed_at": "2026-12-09T08:51:31Z",
       "topics": [],
       "archived": false,
       "fork": false,
@@ -2976,7 +2928,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Fengzdadi/memory-bench-registry",
@@ -2984,7 +2936,7 @@
       "description": "Structured registry of agent memory benchmarks, with every field traced to its source",
       "stars": 210,
       "forks": 17,
-      "open_issues": 8,
+      "open_issues": 9,
       "language": "HTML",
       "created_at": "2026-10-11T20:06:31Z",
       "pushed_at": "2026-10-12T21:34:45Z",
@@ -2996,15 +2948,15 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Glen-Web-App/best-agent-memory-mcp",
       "html_url": "https://github.com/Glen-Web-App/best-agent-memory-mcp",
       "description": "Best Agent Memory MCP servers, ranked and compared: long-term memory for Claude Code, Codex, Cursor and any MCP client. Glen, Mem0, Supermemory, Zep, Hindsight, Basic Memory, claude-mem, Graphiti, Cognee, the official memory server and more, with storage, capture model, team sharing, license and live stars.",
-      "stars": 205,
-      "forks": 14,
-      "open_issues": 5,
+      "stars": 204,
+      "forks": 16,
+      "open_issues": 7,
       "language": null,
       "created_at": "2026-11-05T01:23:58Z",
       "pushed_at": "2026-11-05T02:37:58Z",
@@ -3037,7 +2989,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "SodaMem/SodaMem",
@@ -3070,7 +3022,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "ZSeven-W/dsh-noema",
@@ -3103,18 +3055,18 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "neoneye/agent-memory-atlas",
       "html_url": "https://github.com/neoneye/agent-memory-atlas",
       "description": "Comparison of memory systems for agents",
-      "stars": 132,
+      "stars": 133,
       "forks": 17,
       "open_issues": 0,
       "language": "HTML",
       "created_at": "2026-07-26T15:37:02Z",
-      "pushed_at": "2026-12-07T03:06:33Z",
+      "pushed_at": "2026-12-08T23:35:29Z",
       "topics": [
         "agent-memory",
         "agent-memory-system",
@@ -3132,7 +3084,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "uudam42/agent-memory-engine",
@@ -3152,7 +3104,57 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
+    },
+    {
+      "full_name": "DanyellSpizzirri42399/virtual-card-usdt-enterprise-rag-vector-db-vcc-finops",
+      "html_url": "https://github.com/DanyellSpizzirri42399/virtual-card-usdt-enterprise-rag-vector-db-vcc-finops",
+      "description": "An architectural FinOps and payment-clearing guide for enterprise RAG & Agentic Memory stacks (Pinecone / Weaviate / Cohere Rerank / Voyage AI), preventing cross-vendor billing failures and automated indexing overruns via USDT-funded CoreGold Virtual Cards (VCC) and Apple Pay.",
+      "stars": 126,
+      "forks": 0,
+      "open_issues": 0,
+      "language": null,
+      "created_at": "2026-11-13T08:04:49Z",
+      "pushed_at": "2026-11-13T08:06:22Z",
+      "topics": [
+        "apple",
+        "apple-silicon",
+        "coregold",
+        "usdt-checkout"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "memory_context",
+      "buckets": [
+        "memory_context"
+      ],
+      "source": "search",
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
+    },
+    {
+      "full_name": "DarenHsin308365/virtual-card-usdt-enterprise-knowledge-graph-memory-vcc",
+      "html_url": "https://github.com/DarenHsin308365/virtual-card-usdt-enterprise-knowledge-graph-memory-vcc",
+      "description": "聚焦 2026 企业级长程记忆层与图谱检索（GraphRAG / Zep / Mem0 / Neo4j Aura）生产部署，拆解多源嵌入（Embedding）重排并发请款导致的银行锁卡与索引风暴超额风险，提供 CoreGold 商业虚拟卡（VCC）+ USDT + Apple Pay 隔离方案。",
+      "stars": 125,
+      "forks": 0,
+      "open_issues": 0,
+      "language": null,
+      "created_at": "2026-11-13T10:16:53Z",
+      "pushed_at": "2026-11-13T10:17:50Z",
+      "topics": [
+        "ai",
+        "coregold",
+        "ustd",
+        "vcc"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "memory_context",
+      "buckets": [
+        "memory_context"
+      ],
+      "source": "search",
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "diqierjia/StrataGate-AgentMemory",
@@ -3160,10 +3162,10 @@
       "description": "Recent memories stay detailed. Older ones grow concise. Important ones live on.近期记忆保持详细，旧记忆逐渐精简，重要记忆长期存在。",
       "stars": 123,
       "forks": 9,
-      "open_issues": 2,
+      "open_issues": 5,
       "language": "TypeScript",
       "created_at": "2026-08-10T15:29:27Z",
-      "pushed_at": "2026-12-07T04:01:13Z",
+      "pushed_at": "2026-12-09T08:05:24Z",
       "topics": [
         "agent-memory",
         "ai-agents",
@@ -3191,57 +3193,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
-    },
-    {
-      "full_name": "DanyellSpizzirri42399/virtual-card-usdt-enterprise-rag-vector-db-vcc-finops",
-      "html_url": "https://github.com/DanyellSpizzirri42399/virtual-card-usdt-enterprise-rag-vector-db-vcc-finops",
-      "description": "An architectural FinOps and payment-clearing guide for enterprise RAG & Agentic Memory stacks (Pinecone / Weaviate / Cohere Rerank / Voyage AI), preventing cross-vendor billing failures and automated indexing overruns via USDT-funded CoreGold Virtual Cards (VCC) and Apple Pay.",
-      "stars": 123,
-      "forks": 0,
-      "open_issues": 0,
-      "language": null,
-      "created_at": "2026-11-13T08:04:49Z",
-      "pushed_at": "2026-11-13T08:06:22Z",
-      "topics": [
-        "apple",
-        "apple-silicon",
-        "coregold",
-        "usdt-checkout"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "memory_context",
-      "buckets": [
-        "memory_context"
-      ],
-      "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
-    },
-    {
-      "full_name": "DarenHsin308365/virtual-card-usdt-enterprise-knowledge-graph-memory-vcc",
-      "html_url": "https://github.com/DarenHsin308365/virtual-card-usdt-enterprise-knowledge-graph-memory-vcc",
-      "description": "聚焦 2026 企业级长程记忆层与图谱检索（GraphRAG / Zep / Mem0 / Neo4j Aura）生产部署，拆解多源嵌入（Embedding）重排并发请款导致的银行锁卡与索引风暴超额风险，提供 CoreGold 商业虚拟卡（VCC）+ USDT + Apple Pay 隔离方案。",
-      "stars": 123,
-      "forks": 0,
-      "open_issues": 0,
-      "language": null,
-      "created_at": "2026-11-13T10:16:53Z",
-      "pushed_at": "2026-11-13T10:17:50Z",
-      "topics": [
-        "ai",
-        "coregold",
-        "ustd",
-        "vcc"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "memory_context",
-      "buckets": [
-        "memory_context"
-      ],
-      "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "anshulforyou/grandma",
@@ -3274,14 +3226,14 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "lilysttail/Resurface",
       "html_url": "https://github.com/lilysttail/Resurface",
       "description": "Resurface — #1 on the Agent Memory Leaderboard (Cycle 2), Open-Source · Textual Memory track (61.22). Evidence retrieval over long multi-session conversations.",
-      "stars": 115,
-      "forks": 6,
+      "stars": 117,
+      "forks": 7,
       "open_issues": 0,
       "language": "Python",
       "created_at": "2026-10-27T02:26:40Z",
@@ -3299,18 +3251,18 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-10"
+      "query": "\"agent memory\" OR \"memory layer\" OR mem0 OR letta stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "deeplethe/utopia",
       "html_url": "https://github.com/deeplethe/utopia",
       "description": "World's first open-source enterprise world model.",
-      "stars": 9033,
-      "forks": 1252,
-      "open_issues": 84,
+      "stars": 9046,
+      "forks": 1255,
+      "open_issues": 70,
       "language": "Rust",
       "created_at": "2026-08-07T19:33:17Z",
-      "pushed_at": "2026-12-07T00:20:13Z",
+      "pushed_at": "2026-12-09T08:50:59Z",
       "topics": [
         "agent-memory",
         "bitemporal",
@@ -3335,18 +3287,18 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "MemTensor/memmy-agent",
       "html_url": "https://github.com/MemTensor/memmy-agent",
       "description": "🍙  A personal AI agent & local memory hub for all AI agents, gives every AI one shared, fully controlled memory and persistent context — all AI remember the same you. Now supports Claude Code, Codex, OpenClaw and Hermes Agent etc.",
-      "stars": 2382,
+      "stars": 2383,
       "forks": 233,
-      "open_issues": 53,
+      "open_issues": 51,
       "language": "TypeScript",
       "created_at": "2026-07-16T07:57:45Z",
-      "pushed_at": "2026-12-07T02:30:14Z",
+      "pushed_at": "2026-12-09T07:43:32Z",
       "topics": [
         "agent",
         "agentic-ai",
@@ -3376,18 +3328,18 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "avenoxai/avenoxbeyin",
       "html_url": "https://github.com/avenoxai/avenoxbeyin",
       "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md",
-      "stars": 1100,
-      "forks": 119,
-      "open_issues": 74,
+      "stars": 1166,
+      "forks": 124,
+      "open_issues": 99,
       "language": "Python",
       "created_at": "2026-06-29T21:55:11Z",
-      "pushed_at": "2026-12-07T03:28:17Z",
+      "pushed_at": "2026-12-09T02:31:29Z",
       "topics": [],
       "archived": false,
       "fork": false,
@@ -3396,14 +3348,14 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "jaredrhod/ai-memory-vault",
       "html_url": "https://github.com/jaredrhod/ai-memory-vault",
       "description": "Give your AI a real, persistent memory. The open-source system plus templates that turn an Obsidian vault into your AI's working memory. No vector database, just markdown.",
       "stars": 762,
-      "forks": 208,
+      "forks": 209,
       "open_issues": 1,
       "language": null,
       "created_at": "2026-06-18T01:17:27Z",
@@ -3437,18 +3389,18 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Graphicle-AI/graphicle",
       "html_url": "https://github.com/Graphicle-AI/graphicle",
       "description": "Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.",
-      "stars": 645,
+      "stars": 647,
       "forks": 51,
-      "open_issues": 2,
+      "open_issues": 3,
       "language": "Rust",
       "created_at": "2026-10-14T12:25:36Z",
-      "pushed_at": "2026-12-07T03:07:34Z",
+      "pushed_at": "2026-12-08T06:21:41Z",
       "topics": [
         "agent-memory",
         "ai-agents",
@@ -3478,40 +3430,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
-    },
-    {
-      "full_name": "solo-agent/solo",
-      "html_url": "https://github.com/solo-agent/solo",
-      "description": "Solo Agent — an open-source, local-first workspace where humans and AI coding agents collaborate through channels, tasks, teams, and persistent memory.",
-      "stars": 607,
-      "forks": 54,
-      "open_issues": 12,
-      "language": "Go",
-      "created_at": "2026-06-12T01:13:02Z",
-      "pushed_at": "2026-09-13T00:56:53Z",
-      "topics": [
-        "agent-orchestration",
-        "agent-workspace",
-        "ai-agents",
-        "ai-workspace",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "multi-agent",
-        "opencode",
-        "solo",
-        "solo-agent",
-        "soloagent"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "memory_context",
-      "buckets": [
-        "memory_context"
-      ],
-      "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "deepagent-ltd/deepagent-code",
@@ -3536,15 +3455,15 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Phant0Meow/dsh-meow-memory",
       "html_url": "https://github.com/Phant0Meow/dsh-meow-memory",
       "description": "Cross-session memory plugin for DeepSeek Harness: seven-layer SQLite store (soul/user/project/fact/lesson/topic/rules), BM25 retrieval, per-window dream consolidation. 跨会话七层长期记忆插件。",
-      "stars": 420,
+      "stars": 419,
       "forks": 32,
-      "open_issues": 2,
+      "open_issues": 5,
       "language": "TypeScript",
       "created_at": "2026-08-14T08:54:33Z",
       "pushed_at": "2026-12-04T17:38:42Z",
@@ -3562,7 +3481,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Protocol-zero-0/compound-memory",
@@ -3601,13 +3520,13 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Dongbumlee/ontosmith",
       "html_url": "https://github.com/Dongbumlee/ontosmith",
       "description": "A decision-model-based ontology & knowledge-graph builder — builds governed knowledge graphs from your documents, every fact gated and traceable to its evidence.",
-      "stars": 311,
+      "stars": 314,
       "forks": 34,
       "open_issues": 2,
       "language": "Python",
@@ -3629,18 +3548,18 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Jatin-Roopchandani/LORE",
       "html_url": "https://github.com/Jatin-Roopchandani/LORE",
       "description": "Ask questions about the books you own: an AI reader that turns e-books into a knowledge graph and answers with every sentence cited, without spoilers past your chapter. GraphRAG + MCP.",
-      "stars": 298,
-      "forks": 24,
+      "stars": 313,
+      "forks": 25,
       "open_issues": 5,
       "language": "Python",
       "created_at": "2026-08-23T08:25:22Z",
-      "pushed_at": "2026-12-06T19:48:06Z",
+      "pushed_at": "2026-12-09T07:50:39Z",
       "topics": [
         "books",
         "claude",
@@ -3668,7 +3587,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "xcosmosbox/Cairn",
@@ -3699,7 +3618,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "SichengLong26/deepresearch_agent_harness",
@@ -3719,34 +3638,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
-    },
-    {
-      "full_name": "PythonnotJava/RemindAI",
-      "html_url": "https://github.com/PythonnotJava/RemindAI",
-      "description": "Your personal AI workbench on desktop. Execute tools, install skills, connect MCP servers, build persistent memory — all models, one interface.",
-      "stars": 202,
-      "forks": 6,
-      "open_issues": 0,
-      "language": "Dart",
-      "created_at": "2026-06-11T14:05:39Z",
-      "pushed_at": "2026-12-01T00:43:00Z",
-      "topics": [
-        "agent",
-        "flutter",
-        "llm",
-        "mcp",
-        "memory",
-        "skill"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "memory_context",
-      "buckets": [
-        "memory_context"
-      ],
-      "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "ontogr/agentic-graphrag",
@@ -3754,10 +3646,10 @@
       "description": "Context graphs that connect enterprise knowledge, conversation history, and decision traces",
       "stars": 200,
       "forks": 15,
-      "open_issues": 0,
+      "open_issues": 2,
       "language": "Python",
       "created_at": "2026-08-20T07:18:01Z",
-      "pushed_at": "2026-12-05T17:57:16Z",
+      "pushed_at": "2026-12-09T05:17:24Z",
       "topics": [
         "agent",
         "agentic-rag",
@@ -3782,13 +3674,13 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "AbuZar-Ansarii/PocketStrike",
       "html_url": "https://github.com/AbuZar-Ansarii/PocketStrike",
       "description": " PocketStrike is a privacy-first mobile AI workstation. It combines zero-cloud native on-device GGUF inference (ARM NEON accelerated)   │ with frontier cloud LLMs, multi-step ReAct agent tools, Model Context Protocol (MCP) servers, self-evolving cross-session memory, and FLUX neural image   │ generation.",
-      "stars": 181,
+      "stars": 183,
       "forks": 66,
       "open_issues": 4,
       "language": "Dart",
@@ -3819,7 +3711,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "EfficientStreet/hindsight",
@@ -3839,7 +3731,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "abenalisrandolph/riverse-ai-agent",
@@ -3850,7 +3742,7 @@
       "open_issues": 0,
       "language": "HTML",
       "created_at": "2026-11-26T23:39:26Z",
-      "pushed_at": "2026-12-07T01:42:38Z",
+      "pushed_at": "2026-12-08T23:00:31Z",
       "topics": [
         "circuit-breaker",
         "huggingface-transformers",
@@ -3867,7 +3759,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "psinetron/echoes-vault-opencode",
@@ -3898,18 +3790,18 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "HimanshuMohanty-Git24/gitaviswa",
       "html_url": "https://github.com/HimanshuMohanty-Git24/gitaviswa",
       "description": "GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical commentaries, listen to recitations, ask a GraphRAG companion with your own free API key, and keep a private journal. Works offline.",
-      "stars": 155,
-      "forks": 68,
-      "open_issues": 1,
+      "stars": 160,
+      "forks": 70,
+      "open_issues": 0,
       "language": "Cypher",
       "created_at": "2026-11-04T05:20:11Z",
-      "pushed_at": "2026-12-01T04:28:10Z",
+      "pushed_at": "2026-12-08T08:49:00Z",
       "topics": [
         "bhagavad-gita",
         "byok",
@@ -3929,7 +3821,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Francis1998/scholar-rag-agent",
@@ -3937,10 +3829,10 @@
       "description": "Local-first agentic RAG for scientific literature: import RIS, PubMed, CSL-JSON and CSV search exports with dedup previews, blind dual-reviewer screening with Cohen's kappa, active-learning prioritization with advisory SAFE/buscar stopping rules, frozen evidence, human annotations, BibTeX export and multi-LLM routing; offline and reproducible.",
       "stars": 150,
       "forks": 18,
-      "open_issues": 4,
+      "open_issues": 3,
       "language": "Python",
       "created_at": "2026-06-21T05:49:47Z",
-      "pushed_at": "2026-12-07T05:34:19Z",
+      "pushed_at": "2026-12-07T09:26:23Z",
       "topics": [
         "active-learning",
         "agentic-rag",
@@ -3970,7 +3862,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "PerryLink/dsh-memento",
@@ -4004,14 +3896,14 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "nmjfry/active-vision-transformers",
       "html_url": "https://github.com/nmjfry/active-vision-transformers",
       "description": "Active Vision Transformers 👁️ foveated ViTs with persistent memory. Up to 10x fewer FLOPs, runs DINOv3-B at up to 90fps on iPhone 13. Pretrained models & code for training your own active ViTs.",
-      "stars": 134,
-      "forks": 7,
+      "stars": 141,
+      "forks": 8,
       "open_issues": 0,
       "language": "Python",
       "created_at": "2026-11-28T14:36:15Z",
@@ -4033,7 +3925,7 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "HEPTANEG/Sema",
@@ -4064,18 +3956,48 @@
         "memory_context"
       ],
       "source": "search",
-      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-10"
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
+    },
+    {
+      "full_name": "Zer0Qing/Muse",
+      "html_url": "https://github.com/Zer0Qing/Muse",
+      "description": "Local-first personal AI agent for Android: multi-provider chat, persistent memory, interactive cards, and device/SSH automation. | 跑在自己 Android 手机里的个人 AI 助手：支持多模型、长期记忆、互动卡片与真机/SSH 自动化，数据本地留存、无需注册。",
+      "stars": 111,
+      "forks": 19,
+      "open_issues": 9,
+      "language": "Kotlin",
+      "created_at": "2026-07-14T14:43:31Z",
+      "pushed_at": "2026-12-03T10:05:54Z",
+      "topics": [
+        "ai",
+        "android",
+        "chatbot",
+        "compose",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "local-first",
+        "privacy"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "memory_context",
+      "buckets": [
+        "memory_context"
+      ],
+      "source": "search",
+      "query": "\"session memory\" OR \"persistent memory\" OR \"persistent context\" OR graphrag stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "hypit-ai/hypit",
       "html_url": "https://github.com/hypit-ai/hypit",
       "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-      "stars": 32623,
-      "forks": 3866,
+      "stars": 32907,
+      "forks": 3888,
       "open_issues": 129,
       "language": "TypeScript",
       "created_at": "2026-07-29T18:49:19Z",
-      "pushed_at": "2026-12-05T19:23:10Z",
+      "pushed_at": "2026-12-09T08:33:58Z",
       "topics": [
         "agentic-ai",
         "ai",
@@ -4105,18 +4027,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-10"
+      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "lexmount/moli",
       "html_url": "https://github.com/lexmount/moli",
       "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
-      "stars": 24959,
-      "forks": 736,
-      "open_issues": 1083,
+      "stars": 25015,
+      "forks": 739,
+      "open_issues": 1130,
       "language": "Rust",
       "created_at": "2026-08-10T13:20:30Z",
-      "pushed_at": "2026-12-07T05:41:21Z",
+      "pushed_at": "2026-12-09T08:59:57Z",
       "topics": [
         "ai-agents",
         "ai-tools",
@@ -4142,18 +4064,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-10"
+      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "nightly-labs/openbot",
       "html_url": "https://github.com/nightly-labs/openbot",
       "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-      "stars": 14879,
-      "forks": 1436,
-      "open_issues": 8909,
+      "stars": 15508,
+      "forks": 1515,
+      "open_issues": 9649,
       "language": "TypeScript",
       "created_at": "2026-08-12T21:32:03Z",
-      "pushed_at": "2026-12-07T05:42:19Z",
+      "pushed_at": "2026-12-09T08:59:23Z",
       "topics": [
         "ai-agents",
         "bun",
@@ -4171,18 +4093,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-10"
+      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "CopilotKit/OpenBot",
       "html_url": "https://github.com/CopilotKit/OpenBot",
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "stars": 14810,
-      "forks": 1882,
-      "open_issues": 285,
+      "stars": 14943,
+      "forks": 1901,
+      "open_issues": 275,
       "language": "TypeScript",
       "created_at": "2026-08-17T00:44:59Z",
-      "pushed_at": "2026-12-07T05:42:54Z",
+      "pushed_at": "2026-12-09T07:21:13Z",
       "topics": [
         "ag-ui",
         "agent-governance",
@@ -4199,18 +4121,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-10"
+      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "TencentCloud/Octop",
       "html_url": "https://github.com/TencentCloud/Octop",
       "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
-      "stars": 13001,
-      "forks": 1866,
-      "open_issues": 711,
+      "stars": 13175,
+      "forks": 1878,
+      "open_issues": 659,
       "language": "Python",
       "created_at": "2026-07-08T12:54:20Z",
-      "pushed_at": "2026-12-07T04:02:29Z",
+      "pushed_at": "2026-12-09T08:52:26Z",
       "topics": [
         "agent",
         "agentic-ai",
@@ -4227,14 +4149,14 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-10"
+      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "trycompai/crm",
       "html_url": "https://github.com/trycompai/crm",
       "description": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.",
-      "stars": 12387,
-      "forks": 1858,
+      "stars": 12401,
+      "forks": 1855,
       "open_issues": 22,
       "language": "TypeScript",
       "created_at": "2026-07-31T21:38:51Z",
@@ -4247,18 +4169,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-10"
+      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "makecindy/cindy",
       "html_url": "https://github.com/makecindy/cindy",
       "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
-      "stars": 11044,
-      "forks": 1466,
-      "open_issues": 1915,
+      "stars": 11124,
+      "forks": 1480,
+      "open_issues": 2077,
       "language": "TypeScript",
       "created_at": "2026-07-22T17:49:34Z",
-      "pushed_at": "2026-12-07T05:42:01Z",
+      "pushed_at": "2026-12-09T08:59:35Z",
       "topics": [
         "agent",
         "ai-agent",
@@ -4281,18 +4203,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-10"
+      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "wangzan101/Mika",
       "html_url": "https://github.com/wangzan101/Mika",
       "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-      "stars": 10917,
-      "forks": 2405,
-      "open_issues": 36,
+      "stars": 11076,
+      "forks": 2455,
+      "open_issues": 20,
       "language": "Kotlin",
       "created_at": "2026-10-29T14:34:07Z",
-      "pushed_at": "2026-12-06T17:53:06Z",
+      "pushed_at": "2026-12-09T08:58:28Z",
       "topics": [
         "accessibility",
         "ai-agent",
@@ -4310,18 +4232,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-10"
+      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "vercel-labs/ui",
       "html_url": "https://github.com/vercel-labs/ui",
       "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
-      "stars": 8702,
-      "forks": 316,
-      "open_issues": 258,
+      "stars": 8812,
+      "forks": 318,
+      "open_issues": 183,
       "language": "TypeScript",
       "created_at": "2026-10-26T17:39:27Z",
-      "pushed_at": "2026-12-07T00:33:08Z",
+      "pushed_at": "2026-12-09T06:48:11Z",
       "topics": [
         "accessibility",
         "agent",
@@ -4348,7 +4270,63 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-10"
+      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "larashero3-dotcom/lieflat-charts",
+      "html_url": "https://github.com/larashero3-dotcom/lieflat-charts",
+      "description": "Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。",
+      "stars": 7109,
+      "forks": 425,
+      "open_issues": 0,
+      "language": "HTML",
+      "created_at": "2026-07-16T11:17:49Z",
+      "pushed_at": "2026-11-12T08:29:24Z",
+      "topics": [
+        "agent-skills",
+        "charts",
+        "claude-code",
+        "codex",
+        "data-visualization",
+        "html",
+        "moxt",
+        "svg"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "white_collar",
+      "buckets": [
+        "white_collar"
+      ],
+      "source": "search",
+      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "phone-harness/phone-harness",
+      "html_url": "https://github.com/phone-harness/phone-harness",
+      "description": "let your agent control your phone",
+      "stars": 7069,
+      "forks": 731,
+      "open_issues": 133,
+      "language": "Python",
+      "created_at": "2026-08-07T22:28:53Z",
+      "pushed_at": "2026-12-09T06:17:45Z",
+      "topics": [
+        "agent",
+        "ai",
+        "automation",
+        "developer-tools",
+        "mobile-ai",
+        "mobile-development"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "white_collar",
+      "buckets": [
+        "white_collar"
+      ],
+      "source": "search",
+      "query": "AI agent email OR inbox OR calendar OR meeting stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "openTrinity/mycontext",
@@ -4368,13 +4346,13 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "EvoMap/AutoResearch",
       "html_url": "https://github.com/EvoMap/AutoResearch",
       "description": "AI/ML research agents from idea to paper-ready evidence. An EvoMap open-source project.",
-      "stars": 3124,
+      "stars": 3126,
       "forks": 282,
       "open_issues": 6,
       "language": "Python",
@@ -4388,18 +4366,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "hydra-db/open-glean",
       "html_url": "https://github.com/hydra-db/open-glean",
       "description": "An open-source AI platform for knowledge work. Connect your apps, find answers, and get work done.",
-      "stars": 1617,
-      "forks": 484,
-      "open_issues": 6,
+      "stars": 1615,
+      "forks": 483,
+      "open_issues": 8,
       "language": "TypeScript",
       "created_at": "2026-09-17T05:22:08Z",
-      "pushed_at": "2026-11-02T20:08:12Z",
+      "pushed_at": "2026-12-09T04:36:42Z",
       "topics": [],
       "archived": false,
       "fork": false,
@@ -4408,13 +4386,13 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "dzhng/skills",
       "html_url": "https://github.com/dzhng/skills",
       "description": "Reusable AI agent skills for growing software farms: explore ideas, write specs, let agents build unattended, then curate what grew — weed, prune, and review. Works with Claude Code, Codex, and other skill-compatible agents.",
-      "stars": 1535,
+      "stars": 1539,
       "forks": 86,
       "open_issues": 3,
       "language": "HTML",
@@ -4441,15 +4419,15 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "nexu-io/codex-slides",
       "html_url": "https://github.com/nexu-io/codex-slides",
       "description": "🎨 Open-source AI slide studio inside Codex: image-native decks, every slide a full visual canvas. ⚡ 10+ high-quality slides in ~4–5 minutes — Fast mode renders every page in parallel. 🔍 Watch the whole chain live: research → outline → style → render → edit → present → export PDF/PPTX. 🖥️ Browser-first · zero API keys · durable projects.",
-      "stars": 1011,
-      "forks": 88,
-      "open_issues": 7,
+      "stars": 1013,
+      "forks": 89,
+      "open_issues": 8,
       "language": "TypeScript",
       "created_at": "2026-07-10T10:14:34Z",
       "pushed_at": "2026-07-21T08:59:12Z",
@@ -4482,51 +4460,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "himovo/movo",
-      "html_url": "https://github.com/himovo/movo",
-      "description": "Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, content generation, vibe coding, browser automation, governance, and admin controls.",
-      "stars": 822,
-      "forks": 167,
-      "open_issues": 68,
-      "language": "Python",
-      "created_at": "2026-09-01T08:46:57Z",
-      "pushed_at": "2026-12-04T03:27:38Z",
-      "topics": [
-        "agent",
-        "ai-agents",
-        "brower-automation",
-        "dsh-plugin",
-        "enterprise-agents",
-        "mcp",
-        "movo",
-        "rag",
-        "skills",
-        "vibe-coding",
-        "workflow",
-        "workflow-automation"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "white_collar",
-      "buckets": [
-        "white_collar"
-      ],
-      "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "shuxiachai/academic-commercialization-agent",
       "html_url": "https://github.com/shuxiachai/academic-commercialization-agent",
       "description": "AI multi-agent tool that turns research papers into cited commercialization and tech-transfer assessments: TRL, patent landscape, market and risks. CrewAI + FastAPI, with a reproducible benchmark.",
-      "stars": 789,
-      "forks": 154,
-      "open_issues": 40,
+      "stars": 834,
+      "forks": 176,
+      "open_issues": 57,
       "language": "Python",
       "created_at": "2026-06-25T07:43:09Z",
-      "pushed_at": "2026-12-07T02:24:20Z",
+      "pushed_at": "2026-12-09T06:59:28Z",
       "topics": [
         "academic-research",
         "ai-agent",
@@ -4556,18 +4501,51 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "himovo/movo",
+      "html_url": "https://github.com/himovo/movo",
+      "description": "Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, content generation, vibe coding, browser automation, governance, and admin controls.",
+      "stars": 831,
+      "forks": 169,
+      "open_issues": 68,
+      "language": "Python",
+      "created_at": "2026-09-01T08:46:57Z",
+      "pushed_at": "2026-12-04T03:27:38Z",
+      "topics": [
+        "agent",
+        "ai-agents",
+        "brower-automation",
+        "dsh-plugin",
+        "enterprise-agents",
+        "mcp",
+        "movo",
+        "rag",
+        "skills",
+        "vibe-coding",
+        "workflow",
+        "workflow-automation"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "white_collar",
+      "buckets": [
+        "white_collar"
+      ],
+      "source": "search",
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "uclanlp/OpenVLHarness",
       "html_url": "https://github.com/uclanlp/OpenVLHarness",
       "description": "Official Code for OpenVLHarness: Real-World Visual Agentic Tool‑Use with Multimodal Memory",
-      "stars": 745,
-      "forks": 73,
-      "open_issues": 4,
+      "stars": 748,
+      "forks": 74,
+      "open_issues": 2,
       "language": "Python",
       "created_at": "2026-10-15T06:01:30Z",
-      "pushed_at": "2026-12-06T08:43:08Z",
+      "pushed_at": "2026-12-07T06:03:13Z",
       "topics": [
         "agent-harness",
         "agent-skills",
@@ -4597,13 +4575,13 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "Johell1NS/browser-search",
       "html_url": "https://github.com/Johell1NS/browser-search",
       "description": "A skill for AI agents: search the web with SearXNG, browse with Camofox, bypass protections with CloakBrowser. Anti-hallucination by design. Self-hosted, free, unlimited.",
-      "stars": 557,
+      "stars": 556,
       "forks": 45,
       "open_issues": 2,
       "language": "JavaScript",
@@ -4638,13 +4616,13 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "chutingyean/Agent-Cockpit",
       "html_url": "https://github.com/chutingyean/Agent-Cockpit",
       "description": "Evidence-chain whiteboard + MCP server for AI research agents: every claim traces back to the run and code that produced it. 讓 AI agent 做研究時，每個結論都能追到產生它的程式碼。Claude Code · Codex · Cursor · Gemini CLI",
-      "stars": 525,
+      "stars": 527,
       "forks": 13,
       "open_issues": 0,
       "language": "JavaScript",
@@ -4672,13 +4650,13 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "gameautoresearch/gameautoresearch.github.io",
       "html_url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
       "description": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
-      "stars": 481,
+      "stars": 501,
       "forks": 35,
       "open_issues": 0,
       "language": "Python",
@@ -4692,13 +4670,13 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "Gen-Verse/ScienceBuddy",
       "html_url": "https://github.com/Gen-Verse/ScienceBuddy",
       "description": "ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents",
-      "stars": 429,
+      "stars": 430,
       "forks": 55,
       "open_issues": 0,
       "language": "Python",
@@ -4718,18 +4696,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "mikamikasuki/forest",
       "html_url": "https://github.com/mikamikasuki/forest",
       "description": "FOREST is a research agent for long-horizon science, where evidence gets lost, errors compound, and goals drift. It explores ideas, reads literature, forms hypotheses, runs real experiments, analyzes results, revises paths, and builds a full paper—all in an editable graph you can inspect, branch, redirect, with claims and figures linked to evidence",
-      "stars": 358,
+      "stars": 359,
       "forks": 64,
-      "open_issues": 42,
+      "open_issues": 35,
       "language": "Python",
       "created_at": "2026-09-29T11:06:54Z",
-      "pushed_at": "2026-12-07T05:28:19Z",
+      "pushed_at": "2026-12-08T23:48:41Z",
       "topics": [
         "ai-agents",
         "ai-scientist",
@@ -4745,7 +4723,35 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
+    },
+    {
+      "full_name": "Tencent-Hunyuan/Hyra-results",
+      "html_url": "https://github.com/Tencent-Hunyuan/Hyra-results",
+      "description": "Research artifacts from Hyra (/ˈhaɪ.rɑː/)",
+      "stars": 336,
+      "forks": 25,
+      "open_issues": 1,
+      "language": "Python",
+      "created_at": "2026-07-17T02:27:25Z",
+      "pushed_at": "2026-12-04T08:17:11Z",
+      "topics": [
+        "agent",
+        "ai-for-science",
+        "ai4science",
+        "autoresearch",
+        "coding",
+        "llm",
+        "recursive-self-improvement"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "white_collar",
+      "buckets": [
+        "white_collar"
+      ],
+      "source": "search",
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "lajosdeme/mole",
@@ -4765,18 +4771,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "rrrrrredy/research-toolkit",
       "html_url": "https://github.com/rrrrrredy/research-toolkit",
       "description": "Research methods, workflow tools, and independent review for AI agents, packaged as a Skill, plugin, and local MCP server.",
-      "stars": 315,
+      "stars": 316,
       "forks": 33,
       "open_issues": 0,
       "language": "Python",
       "created_at": "2026-06-24T09:45:45Z",
-      "pushed_at": "2026-11-30T01:54:38Z",
+      "pushed_at": "2026-12-08T06:44:54Z",
       "topics": [
         "agent-plugins",
         "agent-skill",
@@ -4800,35 +4806,7 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
-    },
-    {
-      "full_name": "Tencent-Hunyuan/Hyra-results",
-      "html_url": "https://github.com/Tencent-Hunyuan/Hyra-results",
-      "description": "Research artifacts from Hyra (/ˈhaɪ.rɑː/)",
-      "stars": 311,
-      "forks": 24,
-      "open_issues": 0,
-      "language": "Python",
-      "created_at": "2026-07-17T02:27:25Z",
-      "pushed_at": "2026-12-04T08:17:11Z",
-      "topics": [
-        "agent",
-        "ai-for-science",
-        "ai4science",
-        "autoresearch",
-        "coding",
-        "llm",
-        "recursive-self-improvement"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "white_collar",
-      "buckets": [
-        "white_collar"
-      ],
-      "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "taxueseek/argo",
@@ -4836,7 +4814,7 @@
       "description": "Multi-engine search and deep research for AI agents across 300+ sources, 18 languages, and MCP / CLI.",
       "stars": 291,
       "forks": 27,
-      "open_issues": 0,
+      "open_issues": 10,
       "language": "Python",
       "created_at": "2026-07-18T15:06:11Z",
       "pushed_at": "2026-12-07T01:26:28Z",
@@ -4867,13 +4845,13 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "arsumbris/arsumbris",
       "html_url": "https://github.com/arsumbris/arsumbris",
       "description": "A workspace and framework to build domain-specific systems for agentic knowledge work.",
-      "stars": 274,
+      "stars": 275,
       "forks": 18,
       "open_issues": 3,
       "language": "Python",
@@ -4887,7 +4865,7 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "HezaoHezao/poirot",
@@ -4920,18 +4898,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "BUKOWSKIREAL/magpie-gemini-web",
       "html_url": "https://github.com/BUKOWSKIREAL/magpie-gemini-web",
       "description": "Google AI Studio and Gemini Web provider for Magpie (Gemini 4 Carbon / Hydrogen / Argon, Nano Banana image generation, Deep Research), backed by AIStudio2API and gemini-web2api-go",
-      "stars": 254,
-      "forks": 33,
-      "open_issues": 10,
+      "stars": 260,
+      "forks": 35,
+      "open_issues": 9,
       "language": "JavaScript",
       "created_at": "2026-10-14T02:08:55Z",
-      "pushed_at": "2026-12-07T02:14:58Z",
+      "pushed_at": "2026-12-09T00:42:35Z",
       "topics": [
         "gemini",
         "gemini-web",
@@ -4945,18 +4923,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "KalarisLabs/research-agent-skills",
       "html_url": "https://github.com/KalarisLabs/research-agent-skills",
       "description": "Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypotheses, experimental design, data analysis, paper writing, citation verification and peer review. Claude Code, Codex, Cursor, Gemini CLI and any Agent Skills harness. npx skills add KalarisLabs/research-agent-skills",
-      "stars": 246,
-      "forks": 26,
-      "open_issues": 60,
+      "stars": 257,
+      "forks": 27,
+      "open_issues": 15,
       "language": "Python",
       "created_at": "2026-07-07T11:55:58Z",
-      "pushed_at": "2026-12-03T15:45:59Z",
+      "pushed_at": "2026-12-08T16:48:36Z",
       "topics": [
         "academic-research",
         "academic-writing",
@@ -4986,13 +4964,13 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "wanshuiyin/SuperARIS",
       "html_url": "https://github.com/wanshuiyin/SuperARIS",
       "description": "SuperARIS — Your personal research agent with ARIS (Auto Research In Sleep), powered by a team of agents.",
-      "stars": 245,
+      "stars": 248,
       "forks": 17,
       "open_issues": 0,
       "language": "Python",
@@ -5020,18 +4998,18 @@
         "white_collar"
       ],
       "source": "search",
-      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-10"
+      "query": "\"research agent\" OR autoresearch OR \"deep-research\" OR \"knowledge work\" stars:>20 created:>2026-06-12"
     },
     {
       "full_name": "NVIDIA/SkillEvaluator",
       "html_url": "https://github.com/NVIDIA/SkillEvaluator",
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-      "stars": 4847,
-      "forks": 506,
-      "open_issues": 49,
+      "stars": 4904,
+      "forks": 467,
+      "open_issues": 58,
       "language": "Python",
       "created_at": "2026-06-24T02:32:26Z",
-      "pushed_at": "2026-12-06T19:10:46Z",
+      "pushed_at": "2026-12-09T09:00:08Z",
       "topics": [
         "agent-evaluation",
         "agent-plugins",
@@ -5061,18 +5039,18 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "relai-ai/agent-eval-loop",
       "html_url": "https://github.com/relai-ai/agent-eval-loop",
       "description": "Build evals from traces, code, and coding sessions, then measure and improve AI agent behavior, including your coding agents",
-      "stars": 205,
+      "stars": 213,
       "forks": 19,
       "open_issues": 1,
       "language": "Python",
       "created_at": "2026-11-11T14:20:50Z",
-      "pushed_at": "2026-12-03T02:29:53Z",
+      "pushed_at": "2026-12-08T18:31:39Z",
       "topics": [
         "agent-evals",
         "agent-skills",
@@ -5092,13 +5070,13 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "h9-tec/ai-roadmap-2026",
       "html_url": "https://github.com/h9-tec/ai-roadmap-2026",
       "description": "AI Roadmap 2026: a beginner's path through Foundations, LLM Engineering, Agents, Evaluation, and Production, with verified free resources and a mini-project per layer",
-      "stars": 203,
+      "stars": 204,
       "forks": 25,
       "open_issues": 0,
       "language": null,
@@ -5121,7 +5099,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "awslabs/uaef",
@@ -5162,18 +5140,18 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Blackwellboy/model-serving-minefield",
       "html_url": "https://github.com/Blackwellboy/model-serving-minefield",
       "description": "Community registry of LLM serving-path traps that produce confidently wrong measurements: templates, tool parsers, reasoning fields, quant kernel paths, CUDA toolchains, KV allocation, eval harnesses, versioning. Symptom-first, with the check that catches each.",
-      "stars": 179,
+      "stars": 180,
       "forks": 19,
-      "open_issues": 25,
+      "open_issues": 27,
       "language": "Python",
       "created_at": "2026-07-27T02:07:41Z",
-      "pushed_at": "2026-12-04T02:51:01Z",
+      "pushed_at": "2026-12-08T17:51:01Z",
       "topics": [
         "benchmarking",
         "chat-template",
@@ -5197,7 +5175,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "openlayer-ai/jevals",
@@ -5226,14 +5204,14 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "landedjobs/ai-engineer-portfolio-projects",
       "html_url": "https://github.com/landedjobs/ai-engineer-portfolio-projects",
       "description": "85+ buildable AI engineering portfolio projects for 2026, grouped by theme (RAG, agents, evals, fine-tuning, multimodal…). Free, MIT. By Landed.",
-      "stars": 109,
-      "forks": 10,
+      "stars": 111,
+      "forks": 11,
       "open_issues": 0,
       "language": null,
       "created_at": "2026-06-26T06:31:09Z",
@@ -5257,18 +5235,18 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "wzxsdf/DeepRAG",
       "html_url": "https://github.com/wzxsdf/DeepRAG",
       "description": "基于 LangGraph 的 Agentic RAG 问答系统: Corrective RAG (CRAG) 纠正式检索自纠闭环 · BGE-M3/BM25 混合召回 · Cross-Encoder 重排 · 断点续跑消融评测 | Corrective RAG (CRAG) reference implementation on LangGraph: hybrid retrieval, rerank & eval harness",
-      "stars": 102,
-      "forks": 0,
-      "open_issues": 0,
+      "stars": 105,
+      "forks": 1,
+      "open_issues": 1,
       "language": "Python",
       "created_at": "2026-08-02T16:07:24Z",
-      "pushed_at": "2026-12-06T14:44:34Z",
+      "pushed_at": "2026-12-08T07:17:06Z",
       "topics": [
         "agentic-rag",
         "bge-m3",
@@ -5298,7 +5276,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Ethen-Chuan/evalpilot-support",
@@ -5318,13 +5296,13 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "togethercomputer/hurdle",
       "html_url": "https://github.com/togethercomputer/hurdle",
       "description": "The agent eval framework",
-      "stars": 91,
+      "stars": 92,
       "forks": 13,
       "open_issues": 4,
       "language": "JavaScript",
@@ -5338,13 +5316,13 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Mohamad-Hachem/LangChain_Agent_Evaluation_System",
       "html_url": "https://github.com/Mohamad-Hachem/LangChain_Agent_Evaluation_System",
       "description": "",
-      "stars": 87,
+      "stars": 88,
       "forks": 18,
       "open_issues": 0,
       "language": "Python",
@@ -5358,7 +5336,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "rasbt/local-coding-agent-evals",
@@ -5378,7 +5356,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "AI-Safety-Institute/transect",
@@ -5386,10 +5364,10 @@
       "description": "Transcript analysis for long-horizon agent evaluations",
       "stars": 81,
       "forks": 18,
-      "open_issues": 36,
+      "open_issues": 29,
       "language": "Python",
       "created_at": "2026-09-09T13:36:02Z",
-      "pushed_at": "2026-12-01T00:55:15Z",
+      "pushed_at": "2026-12-08T17:25:18Z",
       "topics": [
         "agents",
         "evals",
@@ -5404,7 +5382,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Hona/openeval",
@@ -5424,7 +5402,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "portyu9/qa-automation-ai-agent-evals",
@@ -5435,7 +5413,7 @@
       "open_issues": 0,
       "language": "Python",
       "created_at": "2026-09-03T12:13:39Z",
-      "pushed_at": "2026-12-07T02:28:20Z",
+      "pushed_at": "2026-12-08T14:12:08Z",
       "topics": [],
       "archived": false,
       "fork": false,
@@ -5444,7 +5422,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "DeepAgentLabs/agentic-evals",
@@ -5464,7 +5442,39 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
+    },
+    {
+      "full_name": "KaelLee335/agent-evaluation-platform",
+      "html_url": "https://github.com/KaelLee335/agent-evaluation-platform",
+      "description": "A black-box evaluation platform for tool-calling agents: benchmark cases, deterministic evaluators, replayable traces, regression gates and optional LLM-judge second opinions.",
+      "stars": 68,
+      "forks": 1,
+      "open_issues": 0,
+      "language": "Python",
+      "created_at": "2026-12-05T06:08:50Z",
+      "pushed_at": "2026-12-09T04:38:18Z",
+      "topics": [
+        "agent",
+        "agent-evaluation",
+        "ai-agent",
+        "benchmark",
+        "evaluation",
+        "llm-evaluation",
+        "pydantic",
+        "python",
+        "regression-testing",
+        "tool-calling",
+        "trace"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "evals",
+      "buckets": [
+        "evals"
+      ],
+      "source": "search",
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "dwarkeshsp/clocktower",
@@ -5484,7 +5494,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Tongyi-MAI/MAI-Gym",
@@ -5504,15 +5514,15 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "jolie-z/jobhunter-ai",
       "html_url": "https://github.com/jolie-z/jobhunter-ai",
       "description": "🚀 AI 全链路求职自动化平台：抓取→清洗→AI评估→简历改写→自动投递，四大招聘平台 + 飞书 ChatOps 指挥 | Industrial-grade AI job-hunting automation: scrape → clean → LLM eval → resume rewrite → auto-apply, with Feishu ChatOps",
-      "stars": 58,
-      "forks": 12,
-      "open_issues": 4,
+      "stars": 62,
+      "forks": 13,
+      "open_issues": 5,
       "language": "Python",
       "created_at": "2026-09-20T13:05:46Z",
       "pushed_at": "2026-12-07T04:46:27Z",
@@ -5544,42 +5554,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
-    },
-    {
-      "full_name": "Hyr1sky/TheGrandQuiz",
-      "html_url": "https://github.com/Hyr1sky/TheGrandQuiz",
-      "description": "Assessment-driven, local-first learning agent built on an observable Agent Runtime and eval harness—grounded ingestion, trace replay, HITL assessment, durable memory, and reviewable voice input.",
-      "stars": 57,
-      "forks": 2,
-      "open_issues": 0,
-      "language": "Python",
-      "created_at": "2026-06-12T07:13:34Z",
-      "pushed_at": "2026-09-16T06:31:05Z",
-      "topics": [
-        "adaptive-learning",
-        "agent-harness",
-        "agent-observability",
-        "agent-runtime",
-        "fastapi",
-        "human-in-the-loop",
-        "llm-agent",
-        "llm-evaluation",
-        "local-first",
-        "python",
-        "rag",
-        "react",
-        "record-replay",
-        "sqlite"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "evals",
-      "buckets": [
-        "evals"
-      ],
-      "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "augety121/MCP-State-Twin",
@@ -5599,7 +5574,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "UniPat-AI/PaperBenchX",
@@ -5619,7 +5594,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "ARSI-LAB/ARSI-Evaluator",
@@ -5627,10 +5602,10 @@
       "description": "Many ways to evaluate. One framework to bring them together. Unify benchmarks, agent evaluations, and performance testing across coding, terminal, office, web, and more.",
       "stars": 41,
       "forks": 11,
-      "open_issues": 13,
+      "open_issues": 12,
       "language": "TypeScript",
       "created_at": "2026-11-01T07:58:48Z",
-      "pushed_at": "2026-12-03T03:42:41Z",
+      "pushed_at": "2026-12-08T07:14:47Z",
       "topics": [
         "agent-evaluation",
         "agentx",
@@ -5655,7 +5630,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "gwendolynashe/llm-evaluation-workbench",
@@ -5675,32 +5650,28 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
-      "full_name": "cma0232/genai-architecture-guide",
-      "html_url": "https://github.com/cma0232/genai-architecture-guide",
-      "description": "A production GenAI architecture guide for Forward Deployed Engineer (FDE) and Applied AI interviews—RAG, agents, evals, security, and operations.",
-      "stars": 33,
-      "forks": 11,
+      "full_name": "mendotaAI/nacra",
+      "html_url": "https://github.com/mendotaAI/nacra",
+      "description": "Nacra: Open-Source Control Plane for Agent Evaluation and RL Environments",
+      "stars": 34,
+      "forks": 4,
       "open_issues": 0,
-      "language": "JavaScript",
-      "created_at": "2026-07-06T19:02:08Z",
-      "pushed_at": "2026-09-18T17:41:52Z",
+      "language": "Python",
+      "created_at": "2026-12-02T22:22:13Z",
+      "pushed_at": "2026-12-06T06:19:32Z",
       "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "ai-engineering",
-        "applied-ai",
-        "forward-deployed-engineer",
-        "genai",
-        "interview-prep",
-        "llm",
-        "llm-evaluation",
+        "agent-evaluation",
+        "benchmarking",
+        "harbor",
+        "llm-agents",
         "mcp",
-        "production-ai",
-        "rag",
-        "system-design"
+        "nemo-gym",
+        "openenv",
+        "reinforcement-learning",
+        "rl-environments"
       ],
       "archived": false,
       "fork": false,
@@ -5709,7 +5680,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-10"
+      "query": "\"agent eval\" OR \"llm eval\" OR \"agent evaluation\" OR \"eval harness\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Accio-org/CommerceAgentBench",
@@ -5729,18 +5700,18 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "TIGER-AI-Lab/WebsiteBench",
       "html_url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
       "description": "Can AI agents rebuild websites through browser exploration?",
-      "stars": 975,
+      "stars": 1018,
       "forks": 59,
-      "open_issues": 119,
+      "open_issues": 120,
       "language": "Python",
       "created_at": "2026-11-04T12:58:50Z",
-      "pushed_at": "2026-11-17T08:54:35Z",
+      "pushed_at": "2026-12-09T05:36:32Z",
       "topics": [
         "agent-evaluation",
         "ai",
@@ -5770,7 +5741,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "yeyuxin777/baoyan-agent-benchmark",
@@ -5790,13 +5761,13 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "zli12321/LHTB",
       "html_url": "https://github.com/zli12321/LHTB",
       "description": "Long Horizon Terminal Benchmark with Dense Reward Grading",
-      "stars": 570,
+      "stars": 571,
       "forks": 35,
       "open_issues": 11,
       "language": "Python",
@@ -5825,18 +5796,18 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "simple-agent-lab/RSIHub",
       "html_url": "https://github.com/simple-agent-lab/RSIHub",
       "description": "A research framework for principled agent self-improvement under frozen evaluators and declared mutation boundaries, recording verifiable lineage to make it reproducible and auditable.",
-      "stars": 401,
-      "forks": 21,
+      "stars": 407,
+      "forks": 22,
       "open_issues": 10,
       "language": "Python",
       "created_at": "2026-07-03T09:54:48Z",
-      "pushed_at": "2026-12-06T09:27:11Z",
+      "pushed_at": "2026-12-09T03:39:27Z",
       "topics": [
         "agent",
         "agent-evolution",
@@ -5858,48 +5829,18 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
-    },
-    {
-      "full_name": "tribgames/mixdog",
-      "html_url": "https://github.com/tribgames/mixdog",
-      "description": "Open-source desktop coding agent where a lead model plans and cheaper models handle search, edits and review.",
-      "stars": 318,
-      "forks": 31,
-      "open_issues": 37,
-      "language": "Rust",
-      "created_at": "2026-06-25T04:59:03Z",
-      "pushed_at": "2026-12-06T12:33:13Z",
-      "topics": [
-        "ai-agent",
-        "claude",
-        "codex",
-        "coding-agent",
-        "desktop-app",
-        "electron",
-        "llm",
-        "mcp",
-        "terminal-bench"
-      ],
-      "archived": false,
-      "fork": false,
-      "bucket": "evals",
-      "buckets": [
-        "evals"
-      ],
-      "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "andylizf/open-daytona",
       "html_url": "https://github.com/andylizf/open-daytona",
       "description": "Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK.",
-      "stars": 299,
+      "stars": 333,
       "forks": 15,
       "open_issues": 0,
       "language": "Python",
       "created_at": "2026-11-29T00:21:53Z",
-      "pushed_at": "2026-12-03T06:46:47Z",
+      "pushed_at": "2026-12-09T06:32:06Z",
       "topics": [
         "agent-sandbox",
         "agentic-rl",
@@ -5921,14 +5862,44 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
+    },
+    {
+      "full_name": "tribgames/mixdog",
+      "html_url": "https://github.com/tribgames/mixdog",
+      "description": "Open-source desktop coding agent where a lead model plans and cheaper models handle search, edits and review.",
+      "stars": 320,
+      "forks": 31,
+      "open_issues": 26,
+      "language": "Rust",
+      "created_at": "2026-06-25T04:59:03Z",
+      "pushed_at": "2026-12-09T08:58:03Z",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "codex",
+        "coding-agent",
+        "desktop-app",
+        "electron",
+        "llm",
+        "mcp",
+        "terminal-bench"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "evals",
+      "buckets": [
+        "evals"
+      ],
+      "source": "search",
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "facebookresearch/swe-sweep",
       "html_url": "https://github.com/facebookresearch/swe-sweep",
       "description": "How many bugs can LMs find & fix in large codebases?",
-      "stars": 269,
-      "forks": 31,
+      "stars": 271,
+      "forks": 32,
       "open_issues": 48,
       "language": "Python",
       "created_at": "2026-10-01T04:59:29Z",
@@ -5953,38 +5924,18 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
-    },
-    {
-      "full_name": "AetherLabsAI/RobotAgentBench",
-      "html_url": "https://github.com/AetherLabsAI/RobotAgentBench",
-      "description": "RobotAgentBench: A benchmark for evaluating open-world robot autonomy in realistic household environments.",
-      "stars": 254,
-      "forks": 4,
-      "open_issues": 1,
-      "language": "Python",
-      "created_at": "2026-10-24T15:36:37Z",
-      "pushed_at": "2026-11-19T09:53:04Z",
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "bucket": "evals",
-      "buckets": [
-        "evals"
-      ],
-      "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Valen-Team/Roller",
       "html_url": "https://github.com/Valen-Team/Roller",
       "description": "Turn agent runs into training data. Roller rolls out Claude Code, Codex, OpenClaw and four other Harnesses in disposable Docker containers, grades benchmark tasks in place, and exports SFT-ready trajectories that keep reasoning, images and compacted-context segments.",
-      "stars": 243,
+      "stars": 258,
       "forks": 9,
-      "open_issues": 7,
+      "open_issues": 6,
       "language": "Python",
       "created_at": "2026-08-19T06:17:15Z",
-      "pushed_at": "2026-12-04T11:13:17Z",
+      "pushed_at": "2026-12-07T11:22:37Z",
       "topics": [
         "agent-evaluation",
         "agent-harness",
@@ -6008,14 +5959,34 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
+    },
+    {
+      "full_name": "AetherLabsAI/RobotAgentBench",
+      "html_url": "https://github.com/AetherLabsAI/RobotAgentBench",
+      "description": "RobotAgentBench: A benchmark for evaluating open-world robot autonomy in realistic household environments.",
+      "stars": 254,
+      "forks": 4,
+      "open_issues": 1,
+      "language": "Python",
+      "created_at": "2026-10-24T15:36:37Z",
+      "pushed_at": "2026-11-19T09:53:04Z",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "bucket": "evals",
+      "buckets": [
+        "evals"
+      ],
+      "source": "search",
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "ant-intl/BizAgentBench",
       "html_url": "https://github.com/ant-intl/BizAgentBench",
       "description": "",
-      "stars": 201,
-      "forks": 37,
+      "stars": 200,
+      "forks": 38,
       "open_issues": 0,
       "language": "Python",
       "created_at": "2026-10-14T06:31:33Z",
@@ -6028,7 +5999,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "alanhuangyoo/crux",
@@ -6055,18 +6026,18 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "UiPath/coder_eval",
       "html_url": "https://github.com/UiPath/coder_eval",
       "description": "Playwright for coding agents. Test that your skills, MCP servers, and CLIs actually work when an agent uses them — sandboxed YAML suites, A/B experiments, CI gates.",
-      "stars": 163,
-      "forks": 12,
+      "stars": 164,
+      "forks": 13,
       "open_issues": 32,
       "language": "Python",
       "created_at": "2026-07-09T06:46:59Z",
-      "pushed_at": "2026-12-04T23:22:46Z",
+      "pushed_at": "2026-12-07T11:01:07Z",
       "topics": [
         "agent-evaluation",
         "agent-skills",
@@ -6096,13 +6067,13 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "nagisanzenin/nonhuman",
       "html_url": "https://github.com/nagisanzenin/nonhuman",
       "description": "Agent-first coding mode for any coding agent: -18% billed tokens on Claude Opus 5.5 and -23% on Gemini 4 Neon XHigh (16/16 SWE-Bench Pro, zero security loss, pre-registered).",
-      "stars": 149,
+      "stars": 150,
       "forks": 7,
       "open_issues": 1,
       "language": "Python",
@@ -6124,18 +6095,18 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "hmmgotit/RuoCun",
       "html_url": "https://github.com/hmmgotit/RuoCun",
       "description": "若存是一套 Python 终端 Coding Agent。Terminal-Bench 2.1 项目自测通过 71 / 89 项任务（79.78%）。与官方榜的 Codex + GPT‑6 Astra（xhigh，85.8%）相差约 6 个百分点，按 89 题折算约 5 题。89 题已确认输入 token 的缓存命中率为 99.22%。测评口径见 README。",
-      "stars": 129,
+      "stars": 141,
       "forks": 4,
       "open_issues": 0,
       "language": "Python",
       "created_at": "2026-11-18T12:59:42Z",
-      "pushed_at": "2026-12-06T11:21:21Z",
+      "pushed_at": "2026-12-07T14:34:55Z",
       "topics": [],
       "archived": false,
       "fork": false,
@@ -6144,14 +6115,14 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "harukiseller-droid/commerce-agent-bench",
       "html_url": "https://github.com/harukiseller-droid/commerce-agent-bench",
       "description": "commerce-agent-bench",
       "stars": 98,
-      "forks": 88,
+      "forks": 87,
       "open_issues": 4,
       "language": "Python",
       "created_at": "2026-08-11T23:40:15Z",
@@ -6164,7 +6135,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "OpenMOSS/SWE-bench-Science",
@@ -6190,7 +6161,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "hystax/optscale-kompressor",
@@ -6198,10 +6169,10 @@
       "description": "Cut Codex and Claude Code API bills 20%+ (Terminal-Bench 2.1) without breaking the prompt cache - or get more context room on a subscription. Deterministic, runs locally, one Rust binary, no model.",
       "stars": 87,
       "forks": 13,
-      "open_issues": 11,
+      "open_issues": 9,
       "language": "Rust",
       "created_at": "2026-10-14T11:28:48Z",
-      "pushed_at": "2026-12-02T14:06:43Z",
+      "pushed_at": "2026-12-09T08:46:06Z",
       "topics": [
         "agentic-coding",
         "ai-coding",
@@ -6229,7 +6200,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "tttboy123/jlens-evolve",
@@ -6249,7 +6220,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "ArtlexYoung/dsh-super-code",
@@ -6258,9 +6229,9 @@
       "stars": 84,
       "forks": 0,
       "open_issues": 1,
-      "language": "JavaScript",
+      "language": "TypeScript",
       "created_at": "2026-09-12T16:27:46Z",
-      "pushed_at": "2026-12-06T10:36:31Z",
+      "pushed_at": "2026-12-08T13:27:07Z",
       "topics": [
         "deepseek",
         "deepseek-harness",
@@ -6273,7 +6244,27 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
+    },
+    {
+      "full_name": "patsnap/PatentAgentBench",
+      "html_url": "https://github.com/patsnap/PatentAgentBench",
+      "description": "A benchmark for evaluting professional patent tasks",
+      "stars": 79,
+      "forks": 6,
+      "open_issues": 0,
+      "language": null,
+      "created_at": "2026-10-13T05:22:54Z",
+      "pushed_at": "2026-12-07T03:11:28Z",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "bucket": "evals",
+      "buckets": [
+        "evals"
+      ],
+      "source": "search",
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "FareedKhan-dev/agentic-loop-engineering-course",
@@ -6314,13 +6305,13 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Kotlin/kotlin-swe-bench",
       "html_url": "https://github.com/Kotlin/kotlin-swe-bench",
       "description": "The official Kotlin benchmark by JetBrains",
-      "stars": 61,
+      "stars": 62,
       "forks": 7,
       "open_issues": 7,
       "language": "Python",
@@ -6339,7 +6330,36 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
+    },
+    {
+      "full_name": "lotar/inkling-2-mini-rtx",
+      "html_url": "https://github.com/lotar/inkling-2-mini-rtx",
+      "description": "Open-source TensorFold v6h + Consensus v5.5/v3.3 local inference recipe for Inkling-2-Mini (NVFP4, 262K ctx) on RTX 5090 (32 GB) & RTX PRO 6000 (96 GB)",
+      "stars": 62,
+      "forks": 8,
+      "open_issues": 1,
+      "language": "Python",
+      "created_at": "2026-12-04T16:29:58Z",
+      "pushed_at": "2026-12-09T05:14:36Z",
+      "topics": [
+        "dflash2",
+        "inkling-2-mini",
+        "local-llm",
+        "nvfp4",
+        "rtx-5090",
+        "rtx-pro-6000",
+        "swe-bench",
+        "tensorfold"
+      ],
+      "archived": false,
+      "fork": false,
+      "bucket": "evals",
+      "buckets": [
+        "evals"
+      ],
+      "source": "search",
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     },
     {
       "full_name": "Einsia/SWE-Refactor-Bench",
@@ -6359,47 +6379,7 @@
         "evals"
       ],
       "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
-    },
-    {
-      "full_name": "snorkel-ai/senior-swe-bench-v2026.06",
-      "html_url": "https://github.com/snorkel-ai/senior-swe-bench-v2026.06",
-      "description": "Harbor dataset for Senior SWE-Bench (v2026.06)",
-      "stars": 59,
-      "forks": 8,
-      "open_issues": 1,
-      "language": "Python",
-      "created_at": "2026-06-30T14:47:23Z",
-      "pushed_at": "2026-07-08T00:56:13Z",
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "bucket": "evals",
-      "buckets": [
-        "evals"
-      ],
-      "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
-    },
-    {
-      "full_name": "sierra-research/hyper-tau-bench",
-      "html_url": "https://github.com/sierra-research/hyper-tau-bench",
-      "description": "",
-      "stars": 51,
-      "forks": 14,
-      "open_issues": 3,
-      "language": "HTML",
-      "created_at": "2026-09-04T01:09:27Z",
-      "pushed_at": "2026-11-23T22:57:57Z",
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "bucket": "evals",
-      "buckets": [
-        "evals"
-      ],
-      "source": "search",
-      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-10"
+      "query": "swe-bench OR terminal-bench OR tau-bench OR \"agent bench\" stars:>15 created:>2026-06-12"
     }
   ]
 }
